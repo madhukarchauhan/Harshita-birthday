@@ -82,409 +82,135 @@ footer{text-align:center;padding:35px 15px;color:#e8bdcc;font-size:11px}
 .conf{position:absolute;top:-15px;width:8px;height:13px;animation:fall 3s linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:0}}
 @media(min-width:700px){section{padding:95px 30px}}
-html {
-  scroll-behavior: smooth;
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+.hero{position:relative;overflow:hidden}
+.hero-inner{animation:romanticEntrance 2s ease both}
+@keyframes romanticEntrance{
+0%{opacity:0;transform:translateY(35px) scale(.94);filter:blur(8px)}
+100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
 }
-
-body {
-  overflow-x: hidden;
+.glass,.card,.letter-card,.finalbox{
+backdrop-filter:blur(15px);
+-webkit-backdrop-filter:blur(15px);
+transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease
 }
-
-.hero {
-  position: relative;
-  overflow: hidden;
+.card:hover,.letter-card:hover{
+transform:translateY(-7px);
+box-shadow:0 15px 40px #ffb6c933;
+border-color:#ffb6c977
 }
-
-.hero-inner {
-  animation: romanticEntrance 2s ease both;
+button{transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+button:active{transform:scale(.96)}
+.btn:hover{box-shadow:0 8px 28px #ffb6c966}
+.music{transition:all .35s ease;box-shadow:0 0 15px #ffb6c922}
+.music:active{transform:scale(.95)}
+.letter-card.open{animation:letterReveal .8s ease both}
+@keyframes letterReveal{
+0%{opacity:0;transform:translateY(25px) scale(.96)}
+100%{opacity:1;transform:translateY(0) scale(1)}
 }
-
-@keyframes romanticEntrance {
-  0% {
-    opacity: 0;
-    transform: translateY(35px) scale(.94);
-    filter: blur(8px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-    filter: blur(0);
-  }
+.letter-card.open .letter-content{animation:letterText 1.2s ease both}
+@keyframes letterText{
+from{opacity:0;transform:translateY(15px)}
+to{opacity:1;transform:translateY(0)}
 }
-
-.glass,
-.card,
-.letter-card,
-.finalbox {
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
-  transition: transform .5s ease,
-              box-shadow .5s ease,
-              border-color .5s ease;
+#reveal{animation:finalEntrance 1.3s ease both}
+@keyframes finalEntrance{
+from{opacity:0;transform:scale(.85);filter:blur(10px)}
+to{opacity:1;transform:scale(1);filter:blur(0)}
 }
-
-.card:hover,
-.letter-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 40px #ffb6c933;
-  border-color: #ffb6c977;
+.hero h1,#reveal h2{text-shadow:0 0 12px #ffb6c955,0 0 30px #ffb6c933}
+.cards .card{animation:cardEntrance .8s ease both}
+.cards .card:nth-child(2){animation-delay:.15s}
+.cards .card:nth-child(3){animation-delay:.3s}
+@keyframes cardEntrance{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
 }
-
-button {
-  transition: transform .3s ease,
-              box-shadow .3s ease,
-              background .3s ease;
+@media (prefers-reduced-motion: reduce){
+.hero-inner,.cards .card,#reveal,.letter-card.open{animation:none}
+*{scroll-behavior:auto!important}
 }
-
-button:active {
-  transform: scale(.96);
+.hero{isolation:isolate}
+.hero::after{
+content:"";position:absolute;inset:0;pointer-events:none;
+background:linear-gradient(115deg,transparent 20%,#ffffff12 45%,#ffb6c933 50%,transparent 75%);
+background-size:250% 100%;animation:cinematicShine 5s ease-in-out infinite
 }
-
-.btn:hover {
-  box-shadow: 0 8px 28px #ffb6c966;
+@keyframes cinematicShine{
+0%{background-position:150% 0}
+100%{background-position:-150% 0}
 }
-
-.music {
-  transition: all .35s ease;
-  box-shadow: 0 0 15px #ffb6c922;
+.cards .glass.card{
+animation:cinematicCard 1s ease both;
+border:1px solid #ffb6c955;
+box-shadow:0 8px 30px #ffb6c922
 }
-
-.music:active {
-  transform: scale(.95);
+.cards .glass.card:nth-child(2){animation-delay:.25s}
+.cards .glass.card:nth-child(3){animation-delay:.5s}
+@keyframes cinematicCard{
+from{opacity:0;transform:translateY(35px) scale(.92)}
+to{opacity:1;transform:translateY(0) scale(1)}
 }
-
-.letter-card.open {
-  animation: letterReveal .8s ease both;
+.hero h1{animation:titleGlow 3s ease-in-out infinite alternate}
+@keyframes titleGlow{
+from{text-shadow:0 0 8px #ffb6c955}
+to{text-shadow:0 0 15px #ffb6c9,0 0 35px #ff69b4}
 }
-
-@keyframes letterReveal {
-  0% {
-    opacity: 0;
-    transform: translateY(25px) scale(.96);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+.letter-card.open{box-shadow:0 0 35px #ffb6c944;border-color:#ffb6c9}
+.music{box-shadow:0 0 18px #ff69b455}
+.music:active{transform:scale(.92)}
+.extra-letter-grid{max-width:800px;margin:30px auto;display:grid;gap:15px}
+.extra-letter{padding:22px;text-align:left;cursor:pointer;transition:.4s}
+.extra-letter:hover{transform:translateY(-5px);box-shadow:0 0 25px #ffb6c944}
+.extra-letter h3{font-family:"Playfair Display",serif;color:#ffcada;margin-bottom:8px}
+.extra-letter p{color:#f3dce5;font-size:12px}
+.extra-letter-content{
+display:none;border-top:1px solid #ffffff33;padding-top:15px;
+margin-top:15px;color:#f8e2e9;font-size:13px;line-height:2;white-space:pre-line
 }
-
-.letter-card.open .letter-content {
-  animation: letterText 1.2s ease both;
+.extra-letter.open .extra-letter-content{display:block;animation:fadeIn .8s}
+.star-area{max-width:600px;margin:25px auto;padding:30px 15px}
+.wish-star{
+display:inline-block;background:none;border:none;color:#ffe6b9;
+font-size:35px;margin:8px;animation:starGlow 2s infinite alternate
 }
-
-@keyframes letterText {
-  from {
-    opacity: 0;
-    transform: translateY(15px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+@keyframes starGlow{
+to{transform:scale(1.2);filter:drop-shadow(0 0 15px pink)}
 }
-
-#reveal {
-  animation: finalEntrance 1.3s ease both;
+#extraWish{
+color:#ffe0e9;font-family:"Playfair Display",serif;font-size:18px;
+line-height:1.8;margin-top:20px;min-height:60px
 }
-
-@keyframes finalEntrance {
-  from {
-    opacity: 0;
-    transform: scale(.85);
-    filter: blur(10px);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-    filter: blur(0);
-  }
+.reason-box{
+max-width:600px;margin:25px auto;padding:35px 20px;min-height:180px;
+display:flex;flex-direction:column;justify-content:center;align-items:center
 }
-
-.hero h1,
-#reveal h2 {
-  text-shadow:
-    0 0 12px #ffb6c955,
-    0 0 30px #ffb6c933;
+#extraReason{
+font-family:"Playfair Display",serif;color:#ffe0e9;font-size:20px;
+line-height:1.8;min-height:90px
 }
-
-.cards .card {
-  animation: cardEntrance .8s ease both;
+.movie-box{
+max-width:650px;min-height:280px;margin:25px auto;padding:30px 20px;
+display:flex;flex-direction:column;align-items:center;justify-content:center
 }
-
-.cards .card:nth-child(2) {
-  animation-delay: .15s;
+#extraMovieText{
+font-family:"Playfair Display",serif;font-size:clamp(20px,5vw,29px);
+line-height:1.8;color:#ffe0e9;min-height:130px;display:flex;
+align-items:center;justify-content:center;transition:opacity .8s
 }
-
-.cards .card:nth-child(3) {
-  animation-delay: .3s;
+.extra-gift{font-size:85px;cursor:pointer;display:inline-block;animation:cakefloat 2s infinite}
+#extraGiftMessage{display:none;animation:cinematicIn 1.5s both;margin-top:25px}
+#extraGiftMessage h2{
+font-family:"Great Vibes",cursive;color:#ffd2df;font-size:clamp(40px,9vw,65px)
 }
-
-@keyframes cardEntrance {
-  from {
-    opacity: 0;
-    transform: translateY(25px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+#extraGiftMessage p{line-height:2;color:#f8dce6;font-size:14px;margin-top:15px}
+.extra-confetti{
+position:fixed;top:-15px;z-index:10;pointer-events:none;animation:extraFall 4s linear forwards
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-inner,
-  .cards .card,
-  #reveal,
-  .letter-card.open {
-    animation: none;
-  }
-
-  * {
-    scroll-behavior: auto !important;
-  }
-  }
-.hero {
-  isolation: isolate;
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(
-    115deg,
-    transparent 20%,
-    #ffffff12 45%,
-    #ffb6c933 50%,
-    transparent 75%
-  );
-  background-size: 250% 100%;
-  animation: cinematicShine 5s ease-in-out infinite;
-}
-
-@keyframes cinematicShine {
-  0% {
-    background-position: 150% 0;
-  }
-  100% {
-    background-position: -150% 0;
-  }
-}
-
-.cards .glass.card {
-  animation: cinematicCard 1s ease both;
-  border: 1px solid #ffb6c955;
-  box-shadow: 0 8px 30px #ffb6c922;
-}
-
-.cards .glass.card:nth-child(2) {
-  animation-delay: .25s;
-}
-
-.cards .glass.card:nth-child(3) {
-  animation-delay: .5s;
-}
-
-@keyframes cinematicCard {
-  from {
-    opacity: 0;
-    transform: translateY(35px) scale(.92);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.hero h1 {
-  animation: titleGlow 3s ease-in-out infinite alternate;
-}
-
-@keyframes titleGlow {
-  from {
-    text-shadow: 0 0 8px #ffb6c955;
-  }
-  to {
-    text-shadow:
-      0 0 15px #ffb6c9,
-      0 0 35px #ff69b4;
-  }
-}
-
-.letter-card.open {
-  box-shadow: 0 0 35px #ffb6c944;
-  border-color: #ffb6c9;
-}
-
-.music {
-  box-shadow: 0 0 18px #ff69b455;
-}
-
-.music:active {
-  transform: scale(.92);
-  } 
-  
-/* NEW SURPRISE FEATURES */
-
-.extra-letter-grid {
-  max-width: 800px;
-  margin: 30px auto;
-  display: grid;
-  gap: 15px;
-}
-
-.extra-letter {
-  padding: 22px;
-  text-align: left;
-  cursor: pointer;
-  transition: .4s;
-}
-
-.extra-letter:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 0 25px #ffb6c944;
-}
-
-.extra-letter h3 {
-  font-family: "Playfair Display",serif;
-  color: #ffcada;
-  margin-bottom: 8px;
-}
-
-.extra-letter p {
-  color: #f3dce5;
-  font-size: 12px;
-}
-
-.extra-letter-content {
-  display: none;
-  border-top: 1px solid #ffffff33;
-  padding-top: 15px;
-  margin-top: 15px;
-  color: #f8e2e9;
-  font-size: 13px;
-  line-height: 2;
-  white-space: pre-line;
-}
-
-.extra-letter.open .extra-letter-content {
-  display: block;
-  animation: fadeIn .8s;
-}
-
-.star-area {
-  max-width: 600px;
-  margin: 25px auto;
-  padding: 30px 15px;
-}
-
-.wish-star {
-  display: inline-block;
-  background: none;
-  border: none;
-  color: #ffe6b9;
-  font-size: 35px;
-  margin: 8px;
-  animation: starGlow 2s infinite alternate;
-}
-
-@keyframes starGlow {
-  to {
-    transform: scale(1.2);
-    filter: drop-shadow(0 0 15px pink);
-  }
-}
-
-#extraWish {
-  color: #ffe0e9;
-  font-family: "Playfair Display",serif;
-  font-size: 18px;
-  line-height: 1.8;
-  margin-top: 20px;
-  min-height: 60px;
-}
-
-.reason-box {
-  max-width: 600px;
-  margin: 25px auto;
-  padding: 35px 20px;
-  min-height: 180px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-#extraReason {
-  font-family: "Playfair Display",serif;
-  color: #ffe0e9;
-  font-size: 20px;
-  line-height: 1.8;
-  min-height: 90px;
-}
-
-.movie-box {
-  max-width: 650px;
-  min-height: 280px;
-  margin: 25px auto;
-  padding: 30px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-#extraMovieText {
-  font-family: "Playfair Display",serif;
-  font-size: clamp(20px,5vw,29px);
-  line-height: 1.8;
-  color: #ffe0e9;
-  min-height: 130px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: opacity .8s;
-}
-
-.extra-gift {
-  font-size: 85px;
-  cursor: pointer;
-  display: inline-block;
-  animation: cakefloat 2s infinite;
-}
-
-#extraGiftMessage {
-  display: none;
-  animation: cinematicIn 1.5s both;
-  margin-top: 25px;
-}
-
-#extraGiftMessage h2 {
-  font-family: "Great Vibes",cursive;
-  color: #ffd2df;
-  font-size: clamp(40px,9vw,65px);
-}
-
-#extraGiftMessage p {
-  line-height: 2;
-  color: #f8dce6;
-  font-size: 14px;
-  margin-top: 15px;
-}
-
-.extra-confetti {
-  position: fixed;
-  top: -15px;
-  z-index: 10;
-  pointer-events: none;
-  animation: extraFall 4s linear forwards;
-}
-
-@keyframes extraFall {
-  to {
-    transform: translateY(110vh) rotate(700deg);
-    opacity: 0;
-  }
+@keyframes extraFall{
+to{transform:translateY(110vh) rotate(700deg);opacity:0}
 }
 </style>
 </head>
@@ -564,7 +290,6 @@ button:active {
 <section>
 <h2 class="section-title">Mere dil se tumhare naam 3 letters 💌</h2>
 <p class="intro">Kuch baatein jo main tumse kehna chahta hoon. Aaram se padhna...</p>
-
 <div class="letter-list">
 
 <div class="glass letter-card">
@@ -627,7 +352,6 @@ Once again, Happy Birthday Harshita! 🎀
 
 Hamesha khush rehna. 💗</div>
 </div>
-
 </div>
 </section>
 
@@ -648,12 +372,9 @@ Hamesha khush rehna. 💗</div>
 <p class="intro">Dua hai tumhari har achhi wish poori ho. Tumhari life mein hamesha khushiyan, sukoon aur pyaar bana rahe.</p>
 </section>
 
-<!-- OPEN WHEN LETTERS -->
-
 <section id="extraLetters">
 <h2 class="section-title">Open When... 💌</h2>
 <p class="intro">Har letter ek alag feeling ke liye, sirf tumhare naam.</p>
-
 <div class="extra-letter-grid">
 
 <div class="glass extra-letter" onclick="extraOpenLetter(this)">
@@ -733,19 +454,13 @@ Thank you for being you.
 You are special, Harshita. Always remember that. 💗
 </div>
 </div>
-
 </div>
 </section>
-
-
-<!-- SKY FULL OF WISHES -->
 
 <section id="extraStars">
 <h2 class="section-title">A Sky Full of Wishes ⭐</h2>
 <p class="intro">Har star par tumhare liye ek special wish chhupi hai.</p>
-
 <div class="glass star-area">
-
 <button class="wish-star" onclick="extraWish(0)">✦</button>
 <button class="wish-star" onclick="extraWish(1)">✧</button>
 <button class="wish-star" onclick="extraWish(2)">✦</button>
@@ -754,71 +469,37 @@ You are special, Harshita. Always remember that. 💗
 <button class="wish-star" onclick="extraWish(5)">✧</button>
 <button class="wish-star" onclick="extraWish(6)">✦</button>
 <button class="wish-star" onclick="extraWish(7)">✧</button>
-
 <p id="extraWish">Choose a star and discover your wish... 💫</p>
-
 </div>
 </section>
-
-
-<!-- 20 REASONS -->
 
 <section id="extraReasons">
 <h2 class="section-title">20 Reasons Why You Are Special ❤️</h2>
 <p class="intro">20 chhoti-chhoti baatein jo tumhe mere liye special banati hain.</p>
-
 <div class="glass reason-box">
 <div id="extraReason">Tap below to discover your first reason... 💗</div>
-
-<button class="btn" onclick="extraNextReason()">
-Discover a Reason ❤️
-</button>
-
-<p id="extraReasonCount" style="margin-top:15px;font-size:12px;color:#f5cbd9">
-0 / 20
-</p>
+<button class="btn" onclick="extraNextReason()">Discover a Reason ❤️</button>
+<p id="extraReasonCount" style="margin-top:15px;font-size:12px;color:#f5cbd9">0 / 20</p>
 </div>
 </section>
-
-
-<!-- CINEMATIC MOVIE -->
 
 <section id="extraMovie">
 <h2 class="section-title">A Little Movie About You 🎬</h2>
 <p class="intro">A few words, a few feelings and a story dedicated to you.</p>
-
 <div class="glass movie-box">
-
-<div id="extraMovieText">
-Every beautiful story has someone special...
-</div>
-
-<button class="btn" onclick="extraPlayMovie()">
-Play Our Little Movie 🎞️
-</button>
-
+<div id="extraMovieText">Every beautiful story has someone special...</div>
+<button class="btn" onclick="extraPlayMovie()">Play Our Little Movie 🎞️</button>
 </div>
 </section>
-
-
-<!-- FINAL GIFT -->
 
 <section id="extraGift">
 <h2 class="section-title">Your Final Little Gift 🎁</h2>
 <p class="intro">Ek last surprise jo sirf tumhare liye hai...</p>
-
 <div class="glass finalbox">
-
-<div class="extra-gift" onclick="extraOpenGift()">
-🎁
-</div>
-
+<div class="extra-gift" onclick="extraOpenGift()">🎁</div>
 <p>Tap the gift to open your surprise.</p>
-
 <div id="extraGiftMessage">
-
 <h2>Happy Birthday Harshita! 💗</h2>
-
 <p>
 Aaj ke din meri bas ek hi wish hai...
 
@@ -831,12 +512,10 @@ Main chahta hoon ki tumhe life mein woh sab mile jo tumhare liye best ho.
 Thank you for being such a beautiful part of my life.
 
 Happy Birthday once again, Harshita! ❤️
-
 <br><br>
 With lots of love,<br>
 Madhukar 💗
 </p>
-
 </div>
 </div>
 </section>
@@ -860,6 +539,11 @@ Madhukar 💗
 </div>
 
 <script>
+// Stop the browser from restoring an old scroll position.
+if ("scrollRestoration" in history) {
+  history.scrollRestoration = "manual";
+}
+
 const PASSWORD="22/09/2026";
 const BIRTHDAY_DATE="2027-01-09";
 
@@ -869,20 +553,43 @@ const passwordInput=document.getElementById("password");
 const error=document.getElementById("error");
 
 function unlock(){
-if(passwordInput.value===PASSWORD){
-loginScreen.style.display="none";
-main.style.display="block";
-startEffects();
-startCountdown();
-document.getElementById("videoLayer").play().catch(()=>{});
-}else{
-error.textContent="Password galat hai. Ek baar phir try karo 💗";
-}
+  if(passwordInput.value.trim()===PASSWORD){
+
+    // Temporarily disable smooth scrolling so the reset is immediate.
+    document.documentElement.style.scrollBehavior="auto";
+    document.body.style.scrollBehavior="auto";
+
+    loginScreen.style.display="none";
+    main.style.display="block";
+
+    window.scrollTo(0,0);
+    document.documentElement.scrollTop=0;
+    document.body.scrollTop=0;
+
+    requestAnimationFrame(()=>{
+      window.scrollTo({top:0,left:0,behavior:"auto"});
+      document.documentElement.scrollTop=0;
+      document.body.scrollTop=0;
+
+      setTimeout(()=>{
+        window.scrollTo({top:0,left:0,behavior:"auto"});
+        document.documentElement.style.scrollBehavior="";
+        document.body.style.scrollBehavior="";
+      },100);
+    });
+
+    startEffects();
+    startCountdown();
+    document.getElementById("videoLayer").play().catch(()=>{});
+
+  }else{
+    error.textContent="Password galat hai. Ek baar phir try karo 💗";
+  }
 }
 
 document.getElementById("unlock").addEventListener("click",unlock);
 passwordInput.addEventListener("keydown",e=>{
-if(e.key==="Enter")unlock();
+  if(e.key==="Enter")unlock();
 });
 
 const music=document.getElementById("music");
@@ -890,100 +597,97 @@ const musicBtn=document.getElementById("musicBtn");
 let musicPlaying=false;
 
 musicBtn.addEventListener("click",async()=>{
-if(!musicPlaying){
-try{
-await music.play();
-musicPlaying=true;
-musicBtn.textContent="♫ Music: On";
-}catch(e){
-musicBtn.textContent="Music load nahi hui";
-}
-}else{
-music.pause();
-musicPlaying=false;
-musicBtn.textContent="♫ Music: Off";
-}
+  if(!musicPlaying){
+    try{
+      await music.play();
+      musicPlaying=true;
+      musicBtn.textContent="♫ Music: On";
+    }catch(e){
+      musicBtn.textContent="Music load nahi hui";
+    }
+  }else{
+    music.pause();
+    musicPlaying=false;
+    musicBtn.textContent="♫ Music: Off";
+  }
 });
 
 document.querySelectorAll(".letterBtn").forEach(btn=>{
-btn.addEventListener("click",()=>{
-const card=btn.closest(".letter-card");
-card.classList.toggle("open");
-btn.textContent=card.classList.contains("open")?"Letter band karo ✉":"Letter kholo 💌";
-});
+  btn.addEventListener("click",()=>{
+    const card=btn.closest(".letter-card");
+    card.classList.toggle("open");
+    btn.textContent=card.classList.contains("open")?"Letter band karo ✉":"Letter kholo 💌";
+  });
 });
 
 function startCountdown(){
-function update(){
-const target=new Date(BIRTHDAY_DATE+"T00:00:00").getTime();
-const diff=target-Date.now();
+  function update(){
+    const target=new Date(BIRTHDAY_DATE+"T00:00:00").getTime();
+    const diff=target-Date.now();
 
-if(diff<=0){
-document.querySelector(".countdown").innerHTML="<div class='script' style='font-size:38px'>It's your special day! 🎂💗</div>";
-return;
-}
+    if(diff<=0){
+      document.querySelector(".countdown").innerHTML="<div class='script' style='font-size:38px'>It's your special day! 🎂💗</div>";
+      return;
+    }
 
-document.getElementById("days").textContent=Math.floor(diff/86400000);
-document.getElementById("hours").textContent=Math.floor(diff%86400000/3600000);
-document.getElementById("minutes").textContent=Math.floor(diff%3600000/60000);
-document.getElementById("seconds").textContent=Math.floor(diff%60000/1000);
-}
-update();
-setInterval(update,1000);
+    document.getElementById("days").textContent=Math.floor(diff/86400000);
+    document.getElementById("hours").textContent=Math.floor(diff%86400000/3600000);
+    document.getElementById("minutes").textContent=Math.floor(diff%3600000/60000);
+    document.getElementById("seconds").textContent=Math.floor(diff%60000/1000);
+  }
+  update();
+  setInterval(update,1000);
 }
 
 function startEffects(){
-const area=document.getElementById("particles");
-setInterval(()=>{
-const el=document.createElement("div");
-const type=Math.random();
+  const area=document.getElementById("particles");
+  setInterval(()=>{
+    const el=document.createElement("div");
+    const type=Math.random();
 
-if(type<.48){
-el.className="heart";
-el.textContent="♥";
-}else if(type<.85){
-el.className="petal";
-}else{
-el.className="sparkle";
-el.textContent="✦";
-}
+    if(type<.48){
+      el.className="heart";
+      el.textContent="♥";
+    }else if(type<.85){
+      el.className="petal";
+    }else{
+      el.className="sparkle";
+      el.textContent="✦";
+    }
 
-el.style.left=Math.random()*100+"%";
-el.style.animationDuration=(7+Math.random()*8)+"s";
-el.style.fontSize=(10+Math.random()*17)+"px";
-area.appendChild(el);
-setTimeout(()=>el.remove(),16000);
-},450);
+    el.style.left=Math.random()*100+"%";
+    el.style.animationDuration=(7+Math.random()*8)+"s";
+    el.style.fontSize=(10+Math.random()*17)+"px";
+    area.appendChild(el);
+    setTimeout(()=>el.remove(),16000);
+  },450);
 }
 
 document.getElementById("surpriseBtn").addEventListener("click",()=>{
-document.getElementById("reveal").style.display="block";
-document.getElementById("surpriseBtn").style.display="none";
+  document.getElementById("reveal").style.display="block";
+  document.getElementById("surpriseBtn").style.display="none";
 
-const area=document.getElementById("confetti");
+  const area=document.getElementById("confetti");
 
-for(let i=0;i<100;i++){
-const el=document.createElement("div");
-el.className="conf";
-el.style.left=Math.random()*100+"%";
-el.style.background=["#ff9fbd","#ffe1a8","#fff","#d9a8ff"][Math.floor(Math.random()*4)];
-el.style.animationDelay=Math.random()*1.5+"s";
-el.style.animationDuration=(2+Math.random()*2)+"s";
-area.appendChild(el);
-setTimeout(()=>el.remove(),5000);
-}
+  for(let i=0;i<100;i++){
+    const el=document.createElement("div");
+    el.className="conf";
+    el.style.left=Math.random()*100+"%";
+    el.style.background=["#ff9fbd","#ffe1a8","#fff","#d9a8ff"][Math.floor(Math.random()*4)];
+    el.style.animationDelay=Math.random()*1.5+"s";
+    el.style.animationDuration=(2+Math.random()*2)+"s";
+    area.appendChild(el);
+    setTimeout(()=>el.remove(),5000);
+  }
 });
-  
-// EXTRA OPEN WHEN LETTERS
 
-function extraOpenLetter(card) {
+// EXTRA OPEN WHEN LETTERS
+function extraOpenLetter(card){
   card.classList.toggle("open");
 }
 
-
 // SKY WISHES
-
-const extraWishes = [
+const extraWishes=[
   "May your every dream come true. 🌸",
   "May your smile never fade. ❤️",
   "May success follow you everywhere. ✨",
@@ -994,15 +698,12 @@ const extraWishes = [
   "May you always feel loved and appreciated. 💕"
 ];
 
-function extraWish(index) {
-  document.getElementById("extraWish").textContent =
-    extraWishes[index];
+function extraWish(index){
+  document.getElementById("extraWish").textContent=extraWishes[index];
 }
 
-
 // 20 REASONS
-
-const extraReasons = [
+const extraReasons=[
   "Because your smile makes ordinary moments special. ❤️",
   "Because your laughter is beautiful.",
   "Because you have your own unique charm.",
@@ -1025,26 +726,21 @@ const extraReasons = [
   "And simply because you are Harshita. 💗"
 ];
 
-let extraReasonIndex = 0;
+let extraReasonIndex=0;
 
-function extraNextReason() {
-  document.getElementById("extraReason").textContent =
-    extraReasons[extraReasonIndex];
-
+function extraNextReason(){
+  document.getElementById("extraReason").textContent=extraReasons[extraReasonIndex];
   extraReasonIndex++;
 
-  if (extraReasonIndex >= extraReasons.length) {
-    extraReasonIndex = 0;
+  if(extraReasonIndex>=extraReasons.length){
+    extraReasonIndex=0;
   }
 
-  document.getElementById("extraReasonCount").textContent =
-    extraReasonIndex + " / 20";
+  document.getElementById("extraReasonCount").textContent=extraReasonIndex+" / 20";
 }
 
-
 // CINEMATIC MOVIE
-
-const extraMovieScenes = [
+const extraMovieScenes=[
   "Every beautiful story has someone special...",
   "And sometimes, someone makes ordinary days beautiful.",
   "Her smile becomes a favourite memory...",
@@ -1056,89 +752,62 @@ const extraMovieScenes = [
   "Happy Birthday, my favourite person! 💗"
 ];
 
-let extraMovieTimer = null;
+let extraMovieTimer=null;
 
-function extraPlayMovie() {
+function extraPlayMovie(){
   clearInterval(extraMovieTimer);
+  let scene=0;
+  const movieText=document.getElementById("extraMovieText");
 
-  let scene = 0;
+  movieText.textContent=extraMovieScenes[scene];
+  movieText.style.opacity=1;
 
-  const movieText =
-    document.getElementById("extraMovieText");
-
-  movieText.textContent = extraMovieScenes[scene];
-  movieText.style.opacity = 1;
-
-  extraMovieTimer = setInterval(() => {
+  extraMovieTimer=setInterval(()=>{
     scene++;
 
-    if (scene >= extraMovieScenes.length) {
+    if(scene>=extraMovieScenes.length){
       clearInterval(extraMovieTimer);
       return;
     }
 
-    movieText.style.opacity = 0;
+    movieText.style.opacity=0;
 
-    setTimeout(() => {
-      movieText.textContent = extraMovieScenes[scene];
-      movieText.style.opacity = 1;
-    }, 700);
+    setTimeout(()=>{
+      movieText.textContent=extraMovieScenes[scene];
+      movieText.style.opacity=1;
+    },700);
 
-  }, 3500);
+  },3500);
 }
 
-
 // FINAL GIFT
+function extraOpenGift(){
+  const message=document.getElementById("extraGiftMessage");
+  message.style.display="block";
 
-function extraOpenGift() {
-  const message =
-    document.getElementById("extraGiftMessage");
-
-  message.style.display = "block";
-
-  const gift =
-    document.querySelector(".extra-gift");
-
-  gift.textContent = "💝";
+  const gift=document.querySelector(".extra-gift");
+  gift.textContent="💝";
 
   extraCelebrate();
 }
 
-
 // CELEBRATION
+function extraCelebrate(){
+  const area=document.getElementById("confetti");
+  const symbols=["💗","✨","🌸","🎉","💕"];
 
-function extraCelebrate() {
-  const area = document.getElementById("confetti");
-
-  const symbols = ["💗", "✨", "🌸", "🎉", "💕"];
-
-  for (let i = 0; i < 65; i++) {
-
-    const piece = document.createElement("div");
-
-    piece.className = "extra-confetti";
-
-    piece.textContent =
-      symbols[Math.floor(Math.random() * symbols.length)];
-
-    piece.style.left = Math.random() * 100 + "vw";
-
-    piece.style.fontSize =
-      (15 + Math.random() * 18) + "px";
-
-    piece.style.animationDuration =
-      (3 + Math.random() * 3) + "s";
-
+  for(let i=0;i<65;i++){
+    const piece=document.createElement("div");
+    piece.className="extra-confetti";
+    piece.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    piece.style.left=Math.random()*100+"vw";
+    piece.style.fontSize=(15+Math.random()*18)+"px";
+    piece.style.animationDuration=(3+Math.random()*3)+"s";
     area.appendChild(piece);
-
-    setTimeout(() => piece.remove(), 6500);
+    setTimeout(()=>piece.remove(),6500);
   }
 }
-
 </script>
-<audio id="bgMusic" controls loop>
-  <source src="./love-me.mp3" type="audio/mpeg">
-  Your browser does not support audio.
-</audio>
-  </body>
+
+</body>
 </html>
