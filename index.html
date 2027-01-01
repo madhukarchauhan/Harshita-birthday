@@ -5,212 +5,666 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>To my favourite person Harshita💗</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Poppins,sans-serif;background:#190d1b;color:white;overflow-x:hidden}
-:root{--pink:#ffb6c9;--deep:#5c1839}
-button{font-family:inherit;cursor:pointer}
-#cinema{position:fixed;inset:0;z-index:-3;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#8b345b,#401b3b 50%,#160d20)}
-#cinema:before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle at 25% 40%,#ff9dbb66,transparent 25%),radial-gradient(circle at 75% 60%,#ffd5a644,transparent 22%);animation:movebg 18s ease-in-out infinite alternate}
-@keyframes movebg{to{transform:translate(4%,4%) scale(1.2)}}
-#videoLayer{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.25}
-.overlay{position:fixed;inset:0;background:linear-gradient(180deg,#170b1b77,#180a1a99);z-index:-2;pointer-events:none}
-#particles,#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
-.heart,.petal,.sparkle{position:absolute;bottom:-30px;animation:rise linear forwards}
-.heart{color:#ff9fbd;font-size:18px}
-.petal{width:11px;height:17px;background:#f7a2bd;border-radius:100% 0 100% 0}
-.sparkle{color:#ffe6b9;font-size:14px}
-@keyframes rise{to{transform:translateY(-110vh) translateX(45px) rotate(450deg);opacity:0}}
-.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:25px}
-.hidden{display:none}
-.glass{background:#ffffff12;border:1px solid #ffffff30;backdrop-filter:blur(15px);border-radius:25px;box-shadow:0 15px 55px #0004}
-.script{font-family:"Great Vibes",cursive;color:#ffd2df;font-weight:400}
-.login{width:min(440px,100%);padding:35px 25px;text-align:center}
-.login h1{font-size:clamp(38px,9vw,55px);margin-bottom:10px}
-.login p{color:#f8dce6;font-size:13px;margin:10px 0 22px;line-height:1.8}
-input{width:100%;padding:14px;border:1px solid #ffffff55;border-radius:12px;background:#ffffff15;color:white;outline:none;text-align:center;font-size:16px}
-input::placeholder{color:#e9cbd6}
-.btn{border:0;border-radius:30px;padding:13px 25px;background:linear-gradient(120deg,#ff9fbd,#f8c6a8);color:#4b1830;font-weight:600;box-shadow:0 6px 22px #ff9fbd44;transition:.3s}
-.btn:hover{transform:translateY(-3px)}
-.login .btn{width:100%;margin-top:15px}
-#error{color:#ffd1dc;font-size:12px;margin-top:12px;min-height:18px}
-#main{display:none}
-nav{position:fixed;top:0;left:0;right:0;padding:12px 17px;display:flex;justify-content:flex-end;z-index:8}
-.music{border:1px solid #ffffff55;background:#ffffff18;color:white;padding:9px 14px;border-radius:25px;font-size:12px}
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 22px 40px}
-.hero-inner{animation:cinematicIn 2s both}
-@keyframes cinematicIn{from{opacity:0;transform:scale(1.13) translateY(20px);filter:blur(8px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
-.hero .small{letter-spacing:5px;font-size:10px;color:#f6c6d5;text-transform:uppercase}
-.hero h1{font-size:clamp(48px,12vw,90px);line-height:1.1;margin:20px 0;text-shadow:0 4px 35px #ffb6c977}
-.hero .sub{max-width:520px;margin:auto;color:#f7dce6;font-size:14px;line-height:1.9}
-.scroll{margin-top:55px;font-size:11px;letter-spacing:3px;color:#f8cbd9;animation:blink 2s infinite}
-@keyframes blink{50%{opacity:.4}}
-section{padding:75px 20px;text-align:center}
-.section-title{font-family:"Playfair Display",serif;font-size:clamp(27px,6vw,42px);color:#ffe0e9;margin-bottom:15px}
-.intro{font-size:13px;color:#e9cbd6;line-height:1.9;max-width:600px;margin:0 auto 30px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:950px;margin:30px auto}
-.card{padding:25px 20px;transition:.5s}
-.card:hover{transform:translateY(-7px) scale(1.02);background:#ffffff20}
-.emoji{font-size:35px;margin-bottom:12px}
-.card h3,.letter-card h3{font-family:"Playfair Display",serif;color:#ffcada;font-size:20px;margin-bottom:10px}
-.card p,.letter-card p{font-size:12px;color:#f3dce5;line-height:1.9}
-.care{max-width:750px;margin:auto;padding:30px}
-.care p{font-family:"Playfair Display",serif;font-size:clamp(19px,4vw,25px);line-height:1.8;color:#ffe4eb}
-.letter-list{max-width:800px;margin:30px auto;display:grid;gap:16px}
-.letter-card{padding:24px;text-align:left}
-.letter-card h3{font-size:21px}
-.letter-card p{font-size:13px}
-.letter-content{display:none;margin-top:15px;border-top:1px solid #ffffff30;padding-top:15px;white-space:pre-line;font-size:13px;line-height:2;color:#f8e2e9}
-.letter-card.open .letter-content{display:block;animation:fadeIn .8s}
-@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.letter-card button{margin-top:15px}
-.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px auto}
-.timebox{min-width:72px;padding:16px 12px}
-.timebox strong{display:block;font-size:25px;color:#ffe0e9}
-.timebox span{font-size:10px;color:#f4cbd8}
-.cake{font-size:75px;filter:drop-shadow(0 0 20px #ff9fbd88);animation:cakefloat 3s ease-in-out infinite}
-@keyframes cakefloat{50%{transform:translateY(-10px)}}
-.final{min-height:75vh;display:flex;align-items:center;justify-content:center}
-.finalbox{max-width:650px;width:100%;padding:35px 22px}
-.finalbox h2{font-size:clamp(42px,10vw,68px);margin:15px 0}
-.finalbox p{font-size:14px;color:#f5dce5;line-height:2;margin:15px 0}
-#reveal{display:none;margin-top:25px;animation:cinematicIn 1.5s both}
-#reveal h2{font-size:clamp(38px,9vw,60px)}
-footer{text-align:center;padding:35px 15px;color:#e8bdcc;font-size:11px}
-.conf{position:absolute;top:-15px;width:8px;height:13px;animation:fall 3s linear forwards}
-@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:0}}
-@media(min-width:700px){section{padding:95px 30px}}
-html{scroll-behavior:smooth}
-body{overflow-x:hidden}
-.hero{position:relative;overflow:hidden}
-.hero-inner{animation:romanticEntrance 2s ease both}
-@keyframes romanticEntrance{
-0%{opacity:0;transform:translateY(35px) scale(.94);filter:blur(8px)}
-100%{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+
+:root{
+--pink:#ffb6c9;
+--deep:#5c1839;
 }
-.glass,.card,.letter-card,.finalbox{
+
+html{scroll-behavior:smooth}
+body{
+font-family:Poppins,sans-serif;
+background:#190d1b;
+color:white;
+overflow-x:hidden;
+}
+
+button{font-family:inherit;cursor:pointer}
+
+#cinema{
+position:fixed;
+inset:0;
+z-index:-3;
+overflow:hidden;
+background:radial-gradient(ellipse at 50% 30%,#8b345b,#401b3b 50%,#160d20);
+}
+
+#cinema:before{
+content:"";
+position:absolute;
+inset:-30%;
+background:
+radial-gradient(circle at 25% 40%,#ff9dbb66,transparent 25%),
+radial-gradient(circle at 75% 60%,#ffd5a644,transparent 22%);
+animation:movebg 18s ease-in-out infinite alternate;
+}
+
+@keyframes movebg{
+to{transform:translate(4%,4%) scale(1.2)}
+}
+
+#videoLayer{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:.25;
+}
+
+.overlay{
+position:fixed;
+inset:0;
+background:linear-gradient(180deg,#170b1b77,#180a1a99);
+z-index:-2;
+pointer-events:none;
+}
+
+#particles,#confetti{
+position:fixed;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+z-index:5;
+}
+
+.heart,.petal,.sparkle{
+position:absolute;
+bottom:-30px;
+animation:rise linear forwards;
+}
+
+.heart{color:#ff9fbd;font-size:18px}
+.petal{
+width:11px;height:17px;
+background:#f7a2bd;
+border-radius:100% 0 100% 0;
+}
+.sparkle{color:#ffe6b9;font-size:14px}
+
+@keyframes rise{
+to{
+transform:translateY(-110vh) translateX(45px) rotate(450deg);
+opacity:0;
+}
+}
+
+.screen{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:25px;
+}
+
+.hidden{display:none}
+
+.glass{
+background:#ffffff12;
+border:1px solid #ffffff30;
 backdrop-filter:blur(15px);
 -webkit-backdrop-filter:blur(15px);
-transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease
+border-radius:25px;
+box-shadow:0 15px 55px #0004;
 }
-.card:hover,.letter-card:hover{
-transform:translateY(-7px);
-box-shadow:0 15px 40px #ffb6c933;
-border-color:#ffb6c977
+
+.script{
+font-family:"Great Vibes",cursive;
+color:#ffd2df;
+font-weight:400;
 }
-button{transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
-button:active{transform:scale(.96)}
-.btn:hover{box-shadow:0 8px 28px #ffb6c966}
-.music{transition:all .35s ease;box-shadow:0 0 15px #ffb6c922}
-.music:active{transform:scale(.95)}
-.letter-card.open{animation:letterReveal .8s ease both}
-@keyframes letterReveal{
-0%{opacity:0;transform:translateY(25px) scale(.96)}
-100%{opacity:1;transform:translateY(0) scale(1)}
+
+.login{
+width:min(440px,100%);
+padding:35px 25px;
+text-align:center;
 }
-.letter-card.open .letter-content{animation:letterText 1.2s ease both}
-@keyframes letterText{
-from{opacity:0;transform:translateY(15px)}
-to{opacity:1;transform:translateY(0)}
+
+.login h1{
+font-size:clamp(38px,9vw,55px);
+margin-bottom:10px;
 }
-#reveal{animation:finalEntrance 1.3s ease both}
-@keyframes finalEntrance{
-from{opacity:0;transform:scale(.85);filter:blur(10px)}
-to{opacity:1;transform:scale(1);filter:blur(0)}
+
+.login p{
+color:#f8dce6;
+font-size:13px;
+margin:10px 0 22px;
+line-height:1.8;
 }
-.hero h1,#reveal h2{text-shadow:0 0 12px #ffb6c955,0 0 30px #ffb6c933}
-.cards .card{animation:cardEntrance .8s ease both}
-.cards .card:nth-child(2){animation-delay:.15s}
-.cards .card:nth-child(3){animation-delay:.3s}
-@keyframes cardEntrance{
-from{opacity:0;transform:translateY(25px)}
-to{opacity:1;transform:translateY(0)}
+
+input{
+width:100%;
+padding:14px;
+border:1px solid #ffffff55;
+border-radius:12px;
+background:#ffffff15;
+color:white;
+outline:none;
+text-align:center;
+font-size:16px;
 }
-@media (prefers-reduced-motion: reduce){
-.hero-inner,.cards .card,#reveal,.letter-card.open{animation:none}
-*{scroll-behavior:auto!important}
+
+input::placeholder{color:#e9cbd6}
+
+.btn{
+border:0;
+border-radius:30px;
+padding:13px 25px;
+background:linear-gradient(120deg,#ff9fbd,#f8c6a8);
+color:#4b1830;
+font-weight:600;
+box-shadow:0 6px 22px #ff9fbd44;
+transition:.3s;
 }
-.hero{isolation:isolate}
-.hero::after{
-content:"";position:absolute;inset:0;pointer-events:none;
-background:linear-gradient(115deg,transparent 20%,#ffffff12 45%,#ffb6c933 50%,transparent 75%);
-background-size:250% 100%;animation:cinematicShine 5s ease-in-out infinite
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 28px #ffb6c966;
 }
-@keyframes cinematicShine{
-0%{background-position:150% 0}
-100%{background-position:-150% 0}
+
+.login .btn{
+width:100%;
+margin-top:15px;
 }
-.cards .glass.card{
-animation:cinematicCard 1s ease both;
-border:1px solid #ffb6c955;
-box-shadow:0 8px 30px #ffb6c922
+
+#error{
+color:#ffd1dc;
+font-size:12px;
+margin-top:12px;
+min-height:18px;
 }
-.cards .glass.card:nth-child(2){animation-delay:.25s}
-.cards .glass.card:nth-child(3){animation-delay:.5s}
-@keyframes cinematicCard{
-from{opacity:0;transform:translateY(35px) scale(.92)}
-to{opacity:1;transform:translateY(0) scale(1)}
+
+#main{display:none}
+
+nav{
+position:fixed;
+top:0;left:0;right:0;
+padding:12px 17px;
+display:flex;
+justify-content:flex-end;
+z-index:8;
 }
-.hero h1{animation:titleGlow 3s ease-in-out infinite alternate}
+
+.music{
+border:1px solid #ffffff55;
+background:#ffffff18;
+color:white;
+padding:9px 14px;
+border-radius:25px;
+font-size:12px;
+box-shadow:0 0 18px #ff69b455;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:80px 22px 40px;
+position:relative;
+overflow:hidden;
+isolation:isolate;
+}
+
+.hero-inner{
+animation:cinematicIn 2s ease both;
+}
+
+@keyframes cinematicIn{
+from{
+opacity:0;
+transform:scale(1.13) translateY(20px);
+filter:blur(8px);
+}
+to{
+opacity:1;
+transform:scale(1);
+filter:blur(0);
+}
+}
+
+.hero .small{
+letter-spacing:5px;
+font-size:10px;
+color:#f6c6d5;
+text-transform:uppercase;
+}
+
+.hero h1{
+font-size:clamp(48px,12vw,90px);
+line-height:1.1;
+margin:20px 0;
+animation:titleGlow 3s ease-in-out infinite alternate;
+}
+
 @keyframes titleGlow{
 from{text-shadow:0 0 8px #ffb6c955}
 to{text-shadow:0 0 15px #ffb6c9,0 0 35px #ff69b4}
 }
-.letter-card.open{box-shadow:0 0 35px #ffb6c944;border-color:#ffb6c9}
-.music{box-shadow:0 0 18px #ff69b455}
-.music:active{transform:scale(.92)}
-.extra-letter-grid{max-width:800px;margin:30px auto;display:grid;gap:15px}
-.extra-letter{padding:22px;text-align:left;cursor:pointer;transition:.4s}
-.extra-letter:hover{transform:translateY(-5px);box-shadow:0 0 25px #ffb6c944}
-.extra-letter h3{font-family:"Playfair Display",serif;color:#ffcada;margin-bottom:8px}
-.extra-letter p{color:#f3dce5;font-size:12px}
+
+.hero .sub{
+max-width:520px;
+margin:auto;
+color:#f7dce6;
+font-size:14px;
+line-height:1.9;
+}
+
+.scroll{
+margin-top:55px;
+font-size:11px;
+letter-spacing:3px;
+color:#f8cbd9;
+animation:blink 2s infinite;
+}
+
+@keyframes blink{50%{opacity:.4}}
+
+.hero::after{
+content:"";
+position:absolute;
+inset:0;
+pointer-events:none;
+background:linear-gradient(115deg,transparent 20%,#ffffff12 45%,#ffb6c933 50%,transparent 75%);
+background-size:250% 100%;
+animation:cinematicShine 5s ease-in-out infinite;
+}
+
+@keyframes cinematicShine{
+0%{background-position:150% 0}
+100%{background-position:-150% 0}
+}
+
+section{
+padding:75px 20px;
+text-align:center;
+}
+
+.section-title{
+font-family:"Playfair Display",serif;
+font-size:clamp(27px,6vw,42px);
+color:#ffe0e9;
+margin-bottom:15px;
+}
+
+.intro{
+font-size:13px;
+color:#e9cbd6;
+line-height:1.9;
+max-width:600px;
+margin:0 auto 30px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:16px;
+max-width:950px;
+margin:30px auto;
+}
+
+.card{
+padding:25px 20px;
+transition:.5s;
+}
+
+.card:hover,.letter-card:hover{
+transform:translateY(-7px);
+box-shadow:0 15px 40px #ffb6c933;
+border-color:#ffb6c977;
+}
+
+.emoji{
+font-size:35px;
+margin-bottom:12px;
+}
+
+.card h3,.letter-card h3{
+font-family:"Playfair Display",serif;
+color:#ffcada;
+font-size:20px;
+margin-bottom:10px;
+}
+
+.card p,.letter-card p{
+font-size:12px;
+color:#f3dce5;
+line-height:1.9;
+}
+
+.care{
+max-width:750px;
+margin:auto;
+padding:30px;
+}
+
+.care p{
+font-family:"Playfair Display",serif;
+font-size:clamp(19px,4vw,25px);
+line-height:1.8;
+color:#ffe4eb;
+}
+
+.letter-list{
+max-width:800px;
+margin:30px auto;
+display:grid;
+gap:16px;
+}
+
+.letter-card{
+padding:24px;
+text-align:left;
+transition:.5s;
+}
+
+.letter-card h3{font-size:21px}
+.letter-card p{font-size:13px}
+
+.letter-content{
+display:none;
+margin-top:15px;
+border-top:1px solid #ffffff30;
+padding-top:15px;
+white-space:pre-line;
+font-size:13px;
+line-height:2;
+color:#f8e2e9;
+}
+
+.letter-card.open .letter-content{
+display:block;
+animation:fadeIn .8s;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(10px)}
+to{opacity:1;transform:none}
+}
+
+.letter-card button{margin-top:15px}
+
+.letter-card.open{
+animation:letterReveal .8s ease both;
+box-shadow:0 0 35px #ffb6c944;
+border-color:#ffb6c9;
+}
+
+@keyframes letterReveal{
+0%{opacity:0;transform:translateY(25px) scale(.96)}
+100%{opacity:1;transform:translateY(0) scale(1)}
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap;
+margin:25px auto;
+}
+
+.timebox{
+min-width:72px;
+padding:16px 12px;
+}
+
+.timebox strong{
+display:block;
+font-size:25px;
+color:#ffe0e9;
+}
+
+.timebox span{
+font-size:10px;
+color:#f4cbd8;
+}
+
+.cake{
+font-size:75px;
+filter:drop-shadow(0 0 20px #ff9fbd88);
+animation:cakefloat 3s ease-in-out infinite;
+}
+
+@keyframes cakefloat{
+50%{transform:translateY(-10px)}
+}
+
+.final{
+min-height:75vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.finalbox{
+max-width:650px;
+width:100%;
+padding:35px 22px;
+}
+
+.finalbox h2{
+font-size:clamp(42px,10vw,68px);
+margin:15px 0;
+}
+
+.finalbox p{
+font-size:14px;
+color:#f5dce5;
+line-height:2;
+margin:15px 0;
+}
+
+#reveal{
+display:none;
+margin-top:25px;
+}
+
+#reveal h2{
+font-size:clamp(38px,9vw,60px);
+}
+
+footer{
+text-align:center;
+padding:35px 15px;
+color:#e8bdcc;
+font-size:11px;
+}
+
+.conf{
+position:absolute;
+top:-15px;
+width:8px;
+height:13px;
+animation:fall 3s linear forwards;
+}
+
+@keyframes fall{
+to{transform:translateY(110vh) rotate(700deg);opacity:0}
+}
+
+.extra-letter-grid{
+max-width:800px;
+margin:30px auto;
+display:grid;
+gap:15px;
+}
+
+.extra-letter{
+padding:22px;
+text-align:left;
+cursor:pointer;
+transition:.4s;
+}
+
+.extra-letter:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #ffb6c944;
+}
+
+.extra-letter h3{
+font-family:"Playfair Display",serif;
+color:#ffcada;
+margin-bottom:8px;
+}
+
+.extra-letter p{
+color:#f3dce5;
+font-size:12px;
+}
+
 .extra-letter-content{
-display:none;border-top:1px solid #ffffff33;padding-top:15px;
-margin-top:15px;color:#f8e2e9;font-size:13px;line-height:2;white-space:pre-line
+display:none;
+border-top:1px solid #ffffff33;
+padding-top:15px;
+margin-top:15px;
+color:#f8e2e9;
+font-size:13px;
+line-height:2;
+white-space:pre-line;
 }
-.extra-letter.open .extra-letter-content{display:block;animation:fadeIn .8s}
-.star-area{max-width:600px;margin:25px auto;padding:30px 15px}
+
+.extra-letter.open .extra-letter-content{
+display:block;
+animation:fadeIn .8s;
+}
+
+.star-area{
+max-width:600px;
+margin:25px auto;
+padding:30px 15px;
+}
+
 .wish-star{
-display:inline-block;background:none;border:none;color:#ffe6b9;
-font-size:35px;margin:8px;animation:starGlow 2s infinite alternate
+display:inline-block;
+background:none;
+border:none;
+color:#ffe6b9;
+font-size:35px;
+margin:8px;
+animation:starGlow 2s infinite alternate;
 }
+
 @keyframes starGlow{
-to{transform:scale(1.2);filter:drop-shadow(0 0 15px pink)}
+to{
+transform:scale(1.2);
+filter:drop-shadow(0 0 15px pink);
 }
+}
+
 #extraWish{
-color:#ffe0e9;font-family:"Playfair Display",serif;font-size:18px;
-line-height:1.8;margin-top:20px;min-height:60px
+color:#ffe0e9;
+font-family:"Playfair Display",serif;
+font-size:18px;
+line-height:1.8;
+margin-top:20px;
+min-height:60px;
 }
+
 .reason-box{
-max-width:600px;margin:25px auto;padding:35px 20px;min-height:180px;
-display:flex;flex-direction:column;justify-content:center;align-items:center
+max-width:600px;
+margin:25px auto;
+padding:35px 20px;
+min-height:180px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
 }
+
 #extraReason{
-font-family:"Playfair Display",serif;color:#ffe0e9;font-size:20px;
-line-height:1.8;min-height:90px
+font-family:"Playfair Display",serif;
+color:#ffe0e9;
+font-size:20px;
+line-height:1.8;
+min-height:90px;
 }
+
 .movie-box{
-max-width:650px;min-height:280px;margin:25px auto;padding:30px 20px;
-display:flex;flex-direction:column;align-items:center;justify-content:center
+max-width:650px;
+min-height:280px;
+margin:25px auto;
+padding:30px 20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
 }
+
 #extraMovieText{
-font-family:"Playfair Display",serif;font-size:clamp(20px,5vw,29px);
-line-height:1.8;color:#ffe0e9;min-height:130px;display:flex;
-align-items:center;justify-content:center;transition:opacity .8s
+font-family:"Playfair Display",serif;
+font-size:clamp(20px,5vw,29px);
+line-height:1.8;
+color:#ffe0e9;
+min-height:130px;
+display:flex;
+align-items:center;
+justify-content:center;
+transition:opacity .8s;
 }
-.extra-gift{font-size:85px;cursor:pointer;display:inline-block;animation:cakefloat 2s infinite}
-#extraGiftMessage{display:none;animation:cinematicIn 1.5s both;margin-top:25px}
+
+.extra-gift{
+font-size:85px;
+cursor:pointer;
+display:inline-block;
+animation:cakefloat 2s infinite;
+}
+
+#extraGiftMessage{
+display:none;
+animation:cinematicIn 1.5s both;
+margin-top:25px;
+}
+
 #extraGiftMessage h2{
-font-family:"Great Vibes",cursive;color:#ffd2df;font-size:clamp(40px,9vw,65px)
+font-family:"Great Vibes",cursive;
+color:#ffd2df;
+font-size:clamp(40px,9vw,65px);
 }
-#extraGiftMessage p{line-height:2;color:#f8dce6;font-size:14px;margin-top:15px}
+
+#extraGiftMessage p{
+line-height:2;
+color:#f8dce6;
+font-size:14px;
+margin-top:15px;
+}
+
 .extra-confetti{
-position:fixed;top:-15px;z-index:10;pointer-events:none;animation:extraFall 4s linear forwards
+position:fixed;
+top:-15px;
+z-index:10;
+pointer-events:none;
+animation:extraFall 4s linear forwards;
 }
+
 @keyframes extraFall{
 to{transform:translateY(110vh) rotate(700deg);opacity:0}
+}
+
+button:active{transform:scale(.96)}
+
+@media(min-width:700px){
+section{padding:95px 30px}
+}
+
+@media(max-width:480px){
+.login{padding:30px 20px}
+section{padding:60px 16px}
+.letter-card{padding:20px 16px}
+.star-area{padding:25px 10px}
+.reason-box{padding:25px 15px}
+}
+
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{
+animation:none!important;
+scroll-behavior:auto!important;
+transition:none!important;
+}
 }
 </style>
 </head>
@@ -222,23 +676,34 @@ to{transform:translateY(110vh) rotate(700deg);opacity:0}
 <source src="cinematic.mp4" type="video/mp4">
 </video>
 </div>
+
 <div class="overlay"></div>
 <div id="particles"></div>
 <div id="confetti"></div>
+
+<!-- PASSWORD SCREEN -->
 
 <div class="screen" id="loginScreen">
 <div class="glass login">
 <div class="script" style="font-size:48px">A little surprise...</div>
 <h1 class="script">Just for Harshita 💗</h1>
 <p>Ek chhoti si duniya, sirf tumhare liye.<br>Apna secret password daalo aur surprise kholo.</p>
+
 <input id="password" type="password" placeholder="Enter your secret password">
+
 <button class="btn" id="unlock">Unlock My Surprise 💌</button>
+
 <div id="error"></div>
 </div>
 </div>
 
+<!-- MAIN WEBSITE -->
+
 <div id="main">
-<nav><button class="music" id="musicBtn">♫ Music: Off</button></nav>
+
+<nav>
+<button class="music" id="musicBtn">♫ Music: Off</button>
+</nav>
 
 <audio id="music" loop>
 <source src="love-me.mp3" type="audio/mpeg">
@@ -247,55 +712,87 @@ to{transform:translateY(110vh) rotate(700deg);opacity:0}
 <header class="hero">
 <div class="hero-inner">
 <div class="small">A little world made with love</div>
+
 <h1 class="script">To my favourite<br>person Harshita💗</h1>
-<p class="sub">Agar meri feelings ko ek chhoti si duniya mein badla jaaye, toh woh duniya kuch aisi hi dikhegi... sirf tumhare liye.</p>
+
+<p class="sub">
+Agar meri feelings ko ek chhoti si duniya mein badla jaaye,
+toh woh duniya kuch aisi hi dikhegi... sirf tumhare liye.
+</p>
+
 <div class="scroll">A LITTLE SURPRISE AWAITS ↓</div>
 </div>
 </header>
 
+<!-- COMPLIMENTS -->
+
 <section>
 <h2 class="section-title">Tumhari kuch baatein jo mujhe pasand hain 🌷</h2>
-<p class="intro">Tumhari bahut si chhoti-chhoti baatein hain jo tumhe special banati hain. Shayad main har baar keh nahi pata, par unki value zaroor karta hoon.</p>
+
+<p class="intro">
+Tumhari bahut si chhoti-chhoti baatein hain jo tumhe special banati hain.
+Shayad main har baar keh nahi pata, par unki value zaroor karta hoon.
+</p>
+
 <div class="cards">
+
 <div class="glass card">
 <div class="emoji">🌷</div>
 <h3>Tumhari smile</h3>
 <p>Tumhari smile mein kuch toh alag baat hai. Bas aise hi muskurati rehna, kyunki tumhari khushi sach mein bahut matter karti hai.</p>
 </div>
+
 <div class="glass card">
 <div class="emoji">✨</div>
 <h3>Tumhara nature</h3>
 <p>Tumhara baat karne ka tareeka, tumhari expressions aur tumhari chhoti-chhoti aadatein tumhe aur bhi special banati hain.</p>
 </div>
+
 <div class="glass card">
 <div class="emoji">🦋</div>
 <h3>Tumhari chhoti baatein</h3>
 <p>Tumhari hasi, tumhari baatein aur woh chhoti-chhoti cheezein jo shayad tum khud bhi notice nahi karti.</p>
 </div>
+
 <div class="glass card">
 <div class="emoji">💗</div>
 <h3>Bas tum</h3>
 <p>Tumhe kisi perfect hone ki zaroorat nahi. Jaisi ho, waise hi bahut pyari aur special ho.</p>
 </div>
+
 </div>
 </section>
+
+<!-- CARE -->
 
 <section>
 <h2 class="section-title">Ek chhoti si reminder tumhare liye 💕</h2>
+
 <div class="glass care">
-<p>Apna khayal rakha karo, time par khana khaya karo, thak jao toh rest kar liya karo. Tumhari smile ke saath-saath tumhari khushi aur sukoon bhi important hai.</p>
+<p>
+Apna khayal rakha karo, time par khana khaya karo,
+thak jao toh rest kar liya karo.
+Tumhari smile ke saath-saath tumhari khushi aur sukoon bhi important hai.
+</p>
 </div>
 </section>
 
+<!-- ALL 8 LETTERS -->
+
 <section>
-<h2 class="section-title">Mere dil se tumhare naam 3 letters 💌</h2>
+
+<h2 class="section-title">Mere dil se tumhare naam 8 letters 💌</h2>
+
 <p class="intro">Kuch baatein jo main tumse kehna chahta hoon. Aaram se padhna...</p>
+
 <div class="letter-list">
 
 <div class="glass letter-card">
 <h3>Letter 01 — Tumhari tareef 🌷</h3>
 <p>Kuch baatein hain jo shayad main roz nahi keh pata...</p>
+
 <button class="btn letterBtn">Letter kholo 💌</button>
+
 <div class="letter-content">Dear Harshita,
 
 Pata hai, tumhari sabse achhi baat kya hai? Tumhari woh chhoti-chhoti baatein jo tumhe tum banati hain.
@@ -314,7 +811,9 @@ Tumhari tareef karne ke liye toh mere paas hazaar baatein hain...</div>
 <div class="glass letter-card">
 <h3>Letter 02 — Meri care tumhare liye 🌸</h3>
 <p>Sirf ek baat nahi, kuch chhoti-chhoti wishes bhi hain...</p>
+
 <button class="btn letterBtn">Letter kholo 💌</button>
+
 <div class="letter-content">Harshita,
 
 Ek baat bolun? Apna khayal thoda zyada rakha karo.
@@ -333,7 +832,9 @@ Tumhari happiness important hai. Hamesha. 💗</div>
 <div class="glass letter-card">
 <h3>Letter 03 — Tumhare birthday ke naam 🎂</h3>
 <p>Ek nayi shuruaat ke liye meri taraf se dher saari wishes...</p>
+
 <button class="btn letterBtn">Letter kholo 💌</button>
+
 <div class="letter-content">Meri favourite person Harshita,
 
 Happy Birthday! 🎂💗
@@ -352,110 +853,202 @@ Once again, Happy Birthday Harshita! 🎀
 
 Hamesha khush rehna. 💗</div>
 </div>
+
+<div class="glass letter-card">
+<h3>Letter 04 — Jab Tum Khud Ko Meri Nazar Se Dekhogi 🥹</h3>
+<p>Kaash tumhe pata hota ki tum mere liye kitni special ho...</p>
+
+<button class="btn letterBtn">Letter kholo 💌</button>
+
+<div class="letter-content">Dear Harshita,
+
+Kaash tum ek baar khud ko meri nazron se dekh paati.
+
+Tumhe samajh aata ki tumhari smile kitni pyari hai, tumhari baatein kitni special hain aur tumhari chhoti-chhoti aadatein mere liye kitni precious hain.
+
+Tumhe shayad apni cuteness ka andaaza bhi nahi hai. Kabhi tumhari expressions dekhkar smile aa jaati hai aur kabhi tumhari baaton ko yaad karke.
+
+Mere liye tum bas beautiful nahi, bahut hi special ho.
+
+Aur ek baat, tumhe hamesha perfect banne ki zaroorat nahi. Jaisi ho, waise hi meri favourite ho.
+
+Bas kabhi apni value mat bhoolna.
+
+You are truly precious, Harshita. 🥹💗</div>
 </div>
 
-<div class="letter-card">
-  <h3>💗 Jab Tum Khud Ko Meri Nazar Se Dekhogi</h3>
-  <p>
-    Kaash tum ek baar khud ko meri nazron se dekh paati.
-    Tumhe samajh aata ki tumhari smile kitni pyari hai,
-    tumhari baatein kitni special hain aur tumhari
-    chhoti-chhoti aadatein mere liye kitni precious hain.
-    Tumhe shayad apni cuteness ka andaaza bhi nahi hai.
-    Mere liye tum bas beautiful nahi, bahut hi special ho. 🥹
-  </p>
+<div class="glass letter-card">
+<h3>Letter 05 — Tumse Judi Meri Chhoti Khushiyan 🌸</h3>
+<p>Tumhari woh baatein jo mere din ko special bana deti hain...</p>
+
+<button class="btn letterBtn">Letter kholo 💌</button>
+
+<div class="letter-content">Harshita,
+
+Pata hai, tumhari ek chhoti si smile bhi mera mood achha kar deti hai.
+
+Tumhara randomly kuch kehna, tumhara hasna aur kabhi-kabhi bina wajah mujhe pareshan karna bhi mujhe bahut pasand hai.
+
+Tumhari chhoti-chhoti baatein meri badi-badi khushiyon ki wajah ban jaati hain.
+
+Kabhi-kabhi normal si conversation bhi mere liye special memory ban jaati hai.
+
+Shayad tumhe andaaza nahi hai ki tumhari presence mere liye kitni meaningful hai.
+
+Thank you meri life mein itni saari cute memories add karne ke liye.
+
+Keep smiling, meri favourite person. 💗</div>
 </div>
 
-<div class="letter-card">
-  <h3>🌸 Tumse Judi Meri Chhoti-Chhoti Khushiyan</h3>
-  <p>
-    Pata hai, tumhari ek chhoti si smile bhi mera mood
-    achha kar deti hai. Tumhara randomly kuch kehna,
-    tumhara hasna aur kabhi-kabhi bina wajah mujhe
-    pareshan karna bhi mujhe bahut pasand hai.
-    Tumhari chhoti-chhoti baatein meri badi-badi
-    khushiyon ki wajah ban jaati hain. 💗
-  </p>
+<div class="glass letter-card">
+<h3>Letter 06 — Ek Vaada Jo Hamesha Rahega ♾️</h3>
+<p>Kuch promises jo main dil se karna chahta hoon...</p>
+
+<button class="btn letterBtn">Letter kholo 💌</button>
+
+<div class="letter-content">Meri Harshita,
+
+Main tumse ek vaada karna chahta hoon.
+
+Main hamesha tumhari feelings ki respect karne ki koshish karunga, tumhari baaton ko samajhunga aur tumhare difficult days mein tumhe support karunga.
+
+Har baar perfect nahi ho paunga, mujhse bhi galtiyan hongi. Lekin apni galti sudharne aur tumhe samajhne ki koshish zaroor karunga.
+
+Main chahta hoon ki tum mere saamne bina kisi hesitation ke apni baatein keh sako.
+
+Tumhare dreams, tumhari happiness aur tumhari individuality mere liye important hain.
+
+Bas itna chahta hoon ki hum ek doosre ko samajhte rahein aur har din ek doosre ke liye thoda better bante rahein.
+
+Always keep smiling. ❤️</div>
 </div>
 
-<div class="letter-card">
-  <h3>♾️ Ek Vaada Jo Hamesha Rahega</h3>
-  <p>
-    Main vaada karta hoon ki tumhari feelings ki respect
-    karunga, tumhari baaton ko samajhne ki koshish karunga
-    aur tumhare difficult days mein tumhe support karunga.
-    Har baar perfect nahi ho paunga, lekin apni galti
-    sudharne aur tumhe samajhne ki koshish zaroor karunga.
-    Tumhari smile mere liye hamesha important rahegi. ❤️
-  </p>
+<div class="glass letter-card">
+<h3>Letter 07 — Warning: Itni Cute Hona Allowed Nahi Hai! 😏</h3>
+<p>Thodi si masti, thodi si flirting...</p>
+
+<button class="btn letterBtn">Letter kholo 💌</button>
+
+<div class="letter-content">Excuse me Miss Harshita!
+
+Aapko pata hai aap kitni cute hain?
+
+Aapki smile par toh alag hi investigation honi chahiye. Itni pyari smile lekar ghoomna aur phir kehna ki main cute nahi hoon? Bilkul unfair!
+
+Aur aapke expressions... uff! Kabhi innocent, kabhi funny aur kabhi itne adorable ki samajh hi nahi aata tareef karun ya bas smile karta rahun.
+
+Ek complaint bhi hai.
+
+Aap itni cute kyun hain? Kya iska koi reason hai? 😂
+
+Aur haan, aapki cuteness ka koi competition nahi, kyunki aap khud hi apni category hain.
+
+Officially declared: Harshita is the cutest! 💗😏</div>
 </div>
 
-<div class="letter-card">
-  <h3>😏 Warning: Itni Cute Hona Allowed Nahi Hai!</h3>
-  <p>
-    Excuse me Miss Harshita! Aapko pata hai aap kitni cute
-    hain? Aapki smile par toh alag hi investigation honi
-    chahiye. Itni pyari smile lekar ghoomna aur phir kehna
-    ki main cute nahi hoon? Bilkul unfair!
-    Aur haan, aapki cuteness ka koi competition nahi,
-    kyunki aap khud hi apni category hain. 😂💕
-  </p>
+<div class="glass letter-card">
+<h3>Letter 08 — Tumhari Aankhon Mein Kho Jaane Ka Mann Karta Hai 🌹</h3>
+<p>Thodi si romantic baatein sirf tumhare liye...</p>
+
+<button class="btn letterBtn">Letter kholo 💌</button>
+
+<div class="letter-content">Meri favourite Harshita,
+
+Kabhi-kabhi tumse baat karte hue mann karta hai ki bas waqt thoda ruk jaaye.
+
+Tumhari aankhon ki chamak, tumhari smile aur tumhara woh cute sa andaaz... pata nahi kaise har baar mera attention tumhari taraf le aata hai.
+
+Tum saamne ho toh normal si baat bhi special lagne lagti hai.
+
+Kabhi tumhari smile dekhkar lagta hai ki duniya ki sabse beautiful cheez shayad yahi moment hai.
+
+Aur sach kahun, tum meri favourite distraction ho.
+
+Tumhari tareef mein jitna likhun utna kam hai.
+
+Bas ek baat yaad rakhna...
+
+Tum meri favourite notification, favourite conversation aur favourite person ho.
+
+I really like you, Harshita. ❤️😘</div>
 </div>
 
-<div class="letter-card">
-  <h3>🌹 Tumhari Aankhon Mein Kho Jaane Ka Mann Karta Hai</h3>
-  <p>
-    Kabhi-kabhi tumse baat karte hue mann karta hai ki
-    bas waqt thoda ruk jaaye. Tumhari aankhon mein jo
-    innocence hai aur tumhari smile mein jo magic hai,
-    woh mujhe har baar tumhari taraf attract karta hai.
-    Tum saamne ho toh normal si baat bhi special lagne
-    lagti hai. Sach kahun, tum meri favourite distraction ho. 😘
-  </p>
 </div>
 </section>
+
+<!-- COUNTDOWN -->
 
 <section>
 <h2 class="section-title">Tumhare special day ka countdown 🎀</h2>
+
 <p class="intro">Bas ab tumhare birthday ka intezaar hai...</p>
+
 <div class="countdown">
-<div class="glass timebox"><strong id="days">--</strong><span>DAYS</span></div>
-<div class="glass timebox"><strong id="hours">--</strong><span>HOURS</span></div>
-<div class="glass timebox"><strong id="minutes">--</strong><span>MINUTES</span></div>
-<div class="glass timebox"><strong id="seconds">--</strong><span>SECONDS</span></div>
+
+<div class="glass timebox">
+<strong id="days">--</strong>
+<span>DAYS</span>
+</div>
+
+<div class="glass timebox">
+<strong id="hours">--</strong>
+<span>HOURS</span>
+</div>
+
+<div class="glass timebox">
+<strong id="minutes">--</strong>
+<span>MINUTES</span>
+</div>
+
+<div class="glass timebox">
+<strong id="seconds">--</strong>
+<span>SECONDS</span>
+</div>
+
 </div>
 </section>
 
+<!-- BIRTHDAY WISH -->
+
 <section>
 <div class="cake">🎂</div>
+
 <h2 class="section-title">Ek wish maang lo, Harshita 💗</h2>
-<p class="intro">Dua hai tumhari har achhi wish poori ho. Tumhari life mein hamesha khushiyan, sukoon aur pyaar bana rahe.</p>
+
+<p class="intro">
+Dua hai tumhari har achhi wish poori ho.
+Tumhari life mein hamesha khushiyan, sukoon aur pyaar bana rahe.
+</p>
 </section>
 
+<!-- OPEN WHEN LETTERS -->
+
 <section id="extraLetters">
+
 <h2 class="section-title">Open When... 💌</h2>
+
 <p class="intro">Har letter ek alag feeling ke liye, sirf tumhare naam.</p>
+
 <div class="extra-letter-grid">
 
 <div class="glass extra-letter" onclick="extraOpenLetter(this)">
 <h3>💗 Open when you are sad</h3>
 <p>Ek chhoti si baat tumhare liye...</p>
-<div class="extra-letter-content">
-Harshita...
+
+<div class="extra-letter-content">Harshita...
 
 Kabhi kabhi din achhe nahi hote, lekin iska matlab ye nahi ki tumhari life mein happiness kam ho gayi hai.
 
 Please khud par pressure mat daalna. Thoda rest karna, apna khayal rakhna aur yaad rakhna ki tumhari smile bahut precious hai.
 
-I wish tumhare saare sad moments jaldi beautiful memories mein badal jaayein. ❤️
-</div>
+I wish tumhare saare sad moments jaldi beautiful memories mein badal jaayein. ❤️</div>
 </div>
 
 <div class="glass extra-letter" onclick="extraOpenLetter(this)">
 <h3>🌙 Open when you miss me</h3>
 <p>Jab meri yaad aaye...</p>
-<div class="extra-letter-content">
-Hey Harshita...
+
+<div class="extra-letter-content">Hey Harshita...
 
 Agar kabhi meri yaad aaye toh ye letter padh lena.
 
@@ -463,15 +1056,14 @@ Chahe hum kitne bhi busy kyun na ho, tumhari importance mere liye kam nahi hoti.
 
 Tumhari baatein aur tumhari smile mere liye hamesha special rahengi.
 
-Sending you lots of love and warm wishes. 💗
-</div>
+Sending you lots of love and warm wishes. 💗</div>
 </div>
 
 <div class="glass extra-letter" onclick="extraOpenLetter(this)">
 <h3>🌸 Open when you need a smile</h3>
 <p>Ek smile toh banti hai!</p>
-<div class="extra-letter-content">
-Oye Harshita!
+
+<div class="extra-letter-content">Oye Harshita!
 
 Itni beautiful smile lekar udaas rehna allowed nahi hai! 😂
 
@@ -479,15 +1071,14 @@ Tumhara cute sa pagalpan, tumhari baatein aur tumhari hasi sab kuch bahut specia
 
 Ab jaldi se ek pyari si smile do.
 
-Stay happy, princess of your own little world! 💕
-</div>
+Stay happy, princess of your own little world! 💕</div>
 </div>
 
 <div class="glass extra-letter" onclick="extraOpenLetter(this)">
 <h3>🦋 Open when you doubt yourself</h3>
 <p>Ek reminder tumhari value ke liye...</p>
-<div class="extra-letter-content">
-Harshita...
+
+<div class="extra-letter-content">Harshita...
 
 Kabhi khud ko kisi aur se compare mat karna.
 
@@ -495,15 +1086,14 @@ Tumhari apni personality, apne dreams aur apni uniqueness hai.
 
 Tum bahut kuch achieve kar sakti ho. Bas apne upar bharosa rakhna aur kabhi apni value mat bhoolna.
 
-I believe in your beautiful future. ❤️
-</div>
+I believe in your beautiful future. ❤️</div>
 </div>
 
 <div class="glass extra-letter" onclick="extraOpenLetter(this)">
 <h3>❤️ Open when you want to feel loved</h3>
 <p>Ek message mere dil se...</p>
-<div class="extra-letter-content">
-My favourite person...
+
+<div class="extra-letter-content">My favourite person...
 
 Tum meri life ka ek bahut beautiful part ho.
 
@@ -511,16 +1101,22 @@ Main hamesha perfect words nahi bol pata, lekin tumhari care karna, tumhari baat
 
 Thank you for being you.
 
-You are special, Harshita. Always remember that. 💗
+You are special, Harshita. Always remember that. 💗</div>
 </div>
-</div>
+
 </div>
 </section>
 
+<!-- STAR WISHES -->
+
 <section id="extraStars">
+
 <h2 class="section-title">A Sky Full of Wishes ⭐</h2>
+
 <p class="intro">Har star par tumhare liye ek special wish chhupi hai.</p>
+
 <div class="glass star-area">
+
 <button class="wish-star" onclick="extraWish(0)">✦</button>
 <button class="wish-star" onclick="extraWish(1)">✧</button>
 <button class="wish-star" onclick="extraWish(2)">✦</button>
@@ -529,37 +1125,66 @@ You are special, Harshita. Always remember that. 💗
 <button class="wish-star" onclick="extraWish(5)">✧</button>
 <button class="wish-star" onclick="extraWish(6)">✦</button>
 <button class="wish-star" onclick="extraWish(7)">✧</button>
+
 <p id="extraWish">Choose a star and discover your wish... 💫</p>
+
 </div>
 </section>
+
+<!-- 20 REASONS -->
 
 <section id="extraReasons">
+
 <h2 class="section-title">20 Reasons Why You Are Special ❤️</h2>
+
 <p class="intro">20 chhoti-chhoti baatein jo tumhe mere liye special banati hain.</p>
+
 <div class="glass reason-box">
+
 <div id="extraReason">Tap below to discover your first reason... 💗</div>
+
 <button class="btn" onclick="extraNextReason()">Discover a Reason ❤️</button>
+
 <p id="extraReasonCount" style="margin-top:15px;font-size:12px;color:#f5cbd9">0 / 20</p>
+
 </div>
 </section>
+
+<!-- CINEMATIC MOVIE -->
 
 <section id="extraMovie">
+
 <h2 class="section-title">A Little Movie About You 🎬</h2>
+
 <p class="intro">A few words, a few feelings and a story dedicated to you.</p>
+
 <div class="glass movie-box">
+
 <div id="extraMovieText">Every beautiful story has someone special...</div>
+
 <button class="btn" onclick="extraPlayMovie()">Play Our Little Movie 🎞️</button>
+
 </div>
 </section>
 
+<!-- FINAL GIFT -->
+
 <section id="extraGift">
+
 <h2 class="section-title">Your Final Little Gift 🎁</h2>
+
 <p class="intro">Ek last surprise jo sirf tumhare liye hai...</p>
+
 <div class="glass finalbox">
+
 <div class="extra-gift" onclick="extraOpenGift()">🎁</div>
+
 <p>Tap the gift to open your surprise.</p>
+
 <div id="extraGiftMessage">
+
 <h2>Happy Birthday Harshita! 💗</h2>
+
 <p>
 Aaj ke din meri bas ek hi wish hai...
 
@@ -572,37 +1197,56 @@ Main chahta hoon ki tumhe life mein woh sab mile jo tumhare liye best ho.
 Thank you for being such a beautiful part of my life.
 
 Happy Birthday once again, Harshita! ❤️
+
 <br><br>
+
 With lots of love,<br>
 Madhukar 💗
 </p>
+
 </div>
 </div>
 </section>
 
+<!-- LAST SURPRISE -->
+
 <section class="final">
+
 <div class="glass finalbox">
+
 <div class="script" style="font-size:43px">One last thing...</div>
+
 <h2 class="script">Ek surprise aur hai 💗</h2>
+
 <p>Abhi toh bas shuruaat thi. Last surprise dekhne ke liye neeche click karo.</p>
+
 <button class="btn" id="surpriseBtn">Reveal My Surprise ✨</button>
+
 <div id="reveal">
+
 <div class="cake">🎂</div>
+
 <h2 class="script">Happy Birthday Harshita! 💗</h2>
-<p>Bas hamesha khush rehna, muskurati rehna aur apne saare sapne poore karna. Tumhari life ka har naya din ek khoobsurat memory lekar aaye. Tum bahut special ho aur tumhari khushi hamesha important rahegi. 🌷</p>
+
+<p>
+Bas hamesha khush rehna, muskurati rehna aur apne saare sapne poore karna.
+Tumhari life ka har naya din ek khoobsurat memory lekar aaye.
+Tum bahut special ho aur tumhari khushi hamesha important rahegi. 🌷
+</p>
+
 <div class="script" style="font-size:35px">Stay happy, stay blessed 💌</div>
+
 </div>
 </div>
 </section>
 
 <footer>Made with lots of care, affection and warm wishes 💗</footer>
+
 </div>
 
 <script>
-// Stop the browser from restoring an old scroll position.
-if ("scrollRestoration" in history) {
-  history.scrollRestoration = "manual";
-}
+
+// PASSWORD AND BIRTHDAY SETTINGS
 
 const PASSWORD="22/09/2026";
 const BIRTHDAY_DATE="2027-01-09";
@@ -612,261 +1256,445 @@ const main=document.getElementById("main");
 const passwordInput=document.getElementById("password");
 const error=document.getElementById("error");
 
+let effectsStarted=false;
+let countdownTimer=null;
+
 function unlock(){
-  if(passwordInput.value.trim()===PASSWORD){
 
-    // Temporarily disable smooth scrolling so the reset is immediate.
-    document.documentElement.style.scrollBehavior="auto";
-    document.body.style.scrollBehavior="auto";
+if(passwordInput.value.trim()===PASSWORD){
 
-    loginScreen.style.display="none";
-    main.style.display="block";
+document.documentElement.style.scrollBehavior="auto";
 
-    window.scrollTo(0,0);
-    document.documentElement.scrollTop=0;
-    document.body.scrollTop=0;
+loginScreen.style.display="none";
+main.style.display="block";
 
-    requestAnimationFrame(()=>{
-      window.scrollTo({top:0,left:0,behavior:"auto"});
-      document.documentElement.scrollTop=0;
-      document.body.scrollTop=0;
+window.scrollTo(0,0);
 
-      setTimeout(()=>{
-        window.scrollTo({top:0,left:0,behavior:"auto"});
-        document.documentElement.style.scrollBehavior="";
-        document.body.style.scrollBehavior="";
-      },100);
-    });
+requestAnimationFrame(()=>{
+window.scrollTo({top:0,left:0,behavior:"auto"});
+document.documentElement.style.scrollBehavior="smooth";
+});
 
-    startEffects();
-    startCountdown();
-    document.getElementById("videoLayer").play().catch(()=>{});
+if(!effectsStarted){
+effectsStarted=true;
+startEffects();
+}
 
-  }else{
-    error.textContent="Password galat hai. Ek baar phir try karo 💗";
-  }
+startCountdown();
+
+const video=document.getElementById("videoLayer");
+video.play().catch(()=>{});
+
+}else{
+
+error.textContent="Password galat hai. Ek baar phir try karo 💗";
+
+}
+
 }
 
 document.getElementById("unlock").addEventListener("click",unlock);
+
 passwordInput.addEventListener("keydown",e=>{
-  if(e.key==="Enter")unlock();
+if(e.key==="Enter")unlock();
 });
+
+
+// MUSIC
 
 const music=document.getElementById("music");
 const musicBtn=document.getElementById("musicBtn");
+
 let musicPlaying=false;
 
 musicBtn.addEventListener("click",async()=>{
-  if(!musicPlaying){
-    try{
-      await music.play();
-      musicPlaying=true;
-      musicBtn.textContent="♫ Music: On";
-    }catch(e){
-      musicBtn.textContent="Music load nahi hui";
-    }
-  }else{
-    music.pause();
-    musicPlaying=false;
-    musicBtn.textContent="♫ Music: Off";
-  }
+
+if(!musicPlaying){
+
+try{
+
+await music.play();
+musicPlaying=true;
+musicBtn.textContent="♫ Music: On";
+
+}catch(e){
+
+musicBtn.textContent="Music load nahi hui";
+
+}
+
+}else{
+
+music.pause();
+musicPlaying=false;
+musicBtn.textContent="♫ Music: Off";
+
+}
+
 });
+
+
+// ALL 8 MAIN LETTERS
 
 document.querySelectorAll(".letterBtn").forEach(btn=>{
-  btn.addEventListener("click",()=>{
-    const card=btn.closest(".letter-card");
-    card.classList.toggle("open");
-    btn.textContent=card.classList.contains("open")?"Letter band karo ✉":"Letter kholo 💌";
-  });
+
+btn.addEventListener("click",()=>{
+
+const card=btn.closest(".letter-card");
+
+card.classList.toggle("open");
+
+btn.textContent=card.classList.contains("open")
+?"Letter band karo ✉"
+:"Letter kholo 💌";
+
 });
+
+});
+
+
+// COUNTDOWN
 
 function startCountdown(){
-  function update(){
-    const target=new Date(BIRTHDAY_DATE+"T00:00:00").getTime();
-    const diff=target-Date.now();
 
-    if(diff<=0){
-      document.querySelector(".countdown").innerHTML="<div class='script' style='font-size:38px'>It's your special day! 🎂💗</div>";
-      return;
-    }
+function update(){
 
-    document.getElementById("days").textContent=Math.floor(diff/86400000);
-    document.getElementById("hours").textContent=Math.floor(diff%86400000/3600000);
-    document.getElementById("minutes").textContent=Math.floor(diff%3600000/60000);
-    document.getElementById("seconds").textContent=Math.floor(diff%60000/1000);
-  }
-  update();
-  setInterval(update,1000);
+const target=new Date(BIRTHDAY_DATE+"T00:00:00").getTime();
+
+const diff=target-Date.now();
+
+if(diff<=0){
+
+document.querySelector(".countdown").innerHTML=
+"<div class='script' style='font-size:38px'>It's your special day! 🎂💗</div>";
+
+clearInterval(countdownTimer);
+return;
+
 }
+
+document.getElementById("days").textContent=
+Math.floor(diff/86400000);
+
+document.getElementById("hours").textContent=
+Math.floor(diff%86400000/3600000);
+
+document.getElementById("minutes").textContent=
+Math.floor(diff%3600000/60000);
+
+document.getElementById("seconds").textContent=
+Math.floor(diff%60000/1000);
+
+}
+
+update();
+
+clearInterval(countdownTimer);
+
+countdownTimer=setInterval(update,1000);
+
+}
+
+
+// FLOATING HEARTS AND PETALS
 
 function startEffects(){
-  const area=document.getElementById("particles");
-  setInterval(()=>{
-    const el=document.createElement("div");
-    const type=Math.random();
 
-    if(type<.48){
-      el.className="heart";
-      el.textContent="♥";
-    }else if(type<.85){
-      el.className="petal";
-    }else{
-      el.className="sparkle";
-      el.textContent="✦";
-    }
+const area=document.getElementById("particles");
 
-    el.style.left=Math.random()*100+"%";
-    el.style.animationDuration=(7+Math.random()*8)+"s";
-    el.style.fontSize=(10+Math.random()*17)+"px";
-    area.appendChild(el);
-    setTimeout(()=>el.remove(),16000);
-  },450);
+setInterval(()=>{
+
+const el=document.createElement("div");
+const type=Math.random();
+
+if(type<.48){
+
+el.className="heart";
+el.textContent="♥";
+
+}else if(type<.85){
+
+el.className="petal";
+
+}else{
+
+el.className="sparkle";
+el.textContent="✦";
+
 }
+
+el.style.left=Math.random()*100+"%";
+
+el.style.animationDuration=(7+Math.random()*8)+"s";
+
+el.style.fontSize=(10+Math.random()*17)+"px";
+
+area.appendChild(el);
+
+setTimeout(()=>el.remove(),16000);
+
+},450);
+
+}
+
+
+// FINAL SURPRISE
 
 document.getElementById("surpriseBtn").addEventListener("click",()=>{
-  document.getElementById("reveal").style.display="block";
-  document.getElementById("surpriseBtn").style.display="none";
 
-  const area=document.getElementById("confetti");
+document.getElementById("reveal").style.display="block";
 
-  for(let i=0;i<100;i++){
-    const el=document.createElement("div");
-    el.className="conf";
-    el.style.left=Math.random()*100+"%";
-    el.style.background=["#ff9fbd","#ffe1a8","#fff","#d9a8ff"][Math.floor(Math.random()*4)];
-    el.style.animationDelay=Math.random()*1.5+"s";
-    el.style.animationDuration=(2+Math.random()*2)+"s";
-    area.appendChild(el);
-    setTimeout(()=>el.remove(),5000);
-  }
-});
+document.getElementById("surpriseBtn").style.display="none";
 
-// EXTRA OPEN WHEN LETTERS
-function extraOpenLetter(card){
-  card.classList.toggle("open");
+const area=document.getElementById("confetti");
+
+for(let i=0;i<100;i++){
+
+const el=document.createElement("div");
+
+el.className="conf";
+
+el.style.left=Math.random()*100+"%";
+
+el.style.background=["#ff9fbd","#ffe1a8","#fff","#d9a8ff"]
+[Math.floor(Math.random()*4)];
+
+el.style.animationDelay=Math.random()*1.5+"s";
+
+el.style.animationDuration=(2+Math.random()*2)+"s";
+
+area.appendChild(el);
+
+setTimeout(()=>el.remove(),5000);
+
 }
 
+});
+
+
+// OPEN WHEN LETTERS
+
+function extraOpenLetter(card){
+
+card.classList.toggle("open");
+
+}
+
+
 // SKY WISHES
+
 const extraWishes=[
-  "May your every dream come true. 🌸",
-  "May your smile never fade. ❤️",
-  "May success follow you everywhere. ✨",
-  "May your heart always stay happy. 💗",
-  "May you always believe in yourself. 🦋",
-  "May your life be full of beautiful memories. 🌷",
-  "May every new day bring you happiness. 🌟",
-  "May you always feel loved and appreciated. 💕"
+
+"May your every dream come true. 🌸",
+
+"May your smile never fade. ❤️",
+
+"May success follow you everywhere. ✨",
+
+"May your heart always stay happy. 💗",
+
+"May you always believe in yourself. 🦋",
+
+"May your life be full of beautiful memories. 🌷",
+
+"May every new day bring you happiness. 🌟",
+
+"May you always feel loved and appreciated. 💕"
+
 ];
 
 function extraWish(index){
-  document.getElementById("extraWish").textContent=extraWishes[index];
+
+document.getElementById("extraWish").textContent=
+extraWishes[index];
+
 }
 
+
 // 20 REASONS
+
 const extraReasons=[
-  "Because your smile makes ordinary moments special. ❤️",
-  "Because your laughter is beautiful.",
-  "Because you have your own unique charm.",
-  "Because your little talks are memorable.",
-  "Because you have a beautiful heart.",
-  "Because your happiness matters.",
-  "Because you are wonderfully unique.",
-  "Because your expressions are adorable.",
-  "Because you have your own beautiful personality.",
-  "Because you deserve every good thing.",
-  "Because your presence makes moments better.",
-  "Because you have beautiful dreams.",
-  "Because you make me smile.",
-  "Because your silly talks are special.",
-  "Because you are precious.",
-  "Because you have a caring nature.",
-  "Because you make memories beautiful.",
-  "Because you deserve endless happiness.",
-  "Because there is no one exactly like you.",
-  "And simply because you are Harshita. 💗"
+
+"Because your smile makes ordinary moments special. ❤️",
+
+"Because your laughter is beautiful.",
+
+"Because you have your own unique charm.",
+
+"Because your little talks are memorable.",
+
+"Because you have a beautiful heart.",
+
+"Because your happiness matters.",
+
+"Because you are wonderfully unique.",
+
+"Because your expressions are adorable.",
+
+"Because you have your own beautiful personality.",
+
+"Because you deserve every good thing.",
+
+"Because your presence makes moments better.",
+
+"Because you have beautiful dreams.",
+
+"Because you make me smile.",
+
+"Because your silly talks are special.",
+
+"Because you are precious.",
+
+"Because you have a caring nature.",
+
+"Because you make memories beautiful.",
+
+"Because you deserve endless happiness.",
+
+"Because there is no one exactly like you.",
+
+"And simply because you are Harshita. 💗"
+
 ];
 
 let extraReasonIndex=0;
 
 function extraNextReason(){
-  document.getElementById("extraReason").textContent=extraReasons[extraReasonIndex];
-  extraReasonIndex++;
 
-  if(extraReasonIndex>=extraReasons.length){
-    extraReasonIndex=0;
-  }
+document.getElementById("extraReason").textContent=
+extraReasons[extraReasonIndex];
 
-  document.getElementById("extraReasonCount").textContent=extraReasonIndex+" / 20";
+// FIXED COUNTER:
+// The last reason will correctly show 20 / 20.
+
+document.getElementById("extraReasonCount").textContent=
+(extraReasonIndex+1)+" / 20";
+
+// Start again from the first reason after the 20th.
+
+extraReasonIndex++;
+
+if(extraReasonIndex>=extraReasons.length){
+
+extraReasonIndex=0;
+
 }
 
+}
+
+
 // CINEMATIC MOVIE
+
 const extraMovieScenes=[
-  "Every beautiful story has someone special...",
-  "And sometimes, someone makes ordinary days beautiful.",
-  "Her smile becomes a favourite memory...",
-  "Her little talks become precious moments...",
-  "Her happiness starts to matter a little more...",
-  "And suddenly, life has more reasons to smile.",
-  "Some people are simply unforgettable...",
-  "Harshita, this little movie is dedicated to you. ❤️",
-  "Happy Birthday, my favourite person! 💗"
+
+"Every beautiful story has someone special...",
+
+"And sometimes, someone makes ordinary days beautiful.",
+
+"Her smile becomes a favourite memory...",
+
+"Her little talks become precious moments...",
+
+"Her happiness starts to matter a little more...",
+
+"And suddenly, life has more reasons to smile.",
+
+"Some people are simply unforgettable...",
+
+"Harshita, this little movie is dedicated to you. ❤️",
+
+"Happy Birthday, my favourite person! 💗"
+
 ];
 
 let extraMovieTimer=null;
+let extraMovieTimeout=null;
 
 function extraPlayMovie(){
-  clearInterval(extraMovieTimer);
-  let scene=0;
-  const movieText=document.getElementById("extraMovieText");
 
-  movieText.textContent=extraMovieScenes[scene];
-  movieText.style.opacity=1;
+clearInterval(extraMovieTimer);
+clearTimeout(extraMovieTimeout);
 
-  extraMovieTimer=setInterval(()=>{
-    scene++;
+let scene=0;
 
-    if(scene>=extraMovieScenes.length){
-      clearInterval(extraMovieTimer);
-      return;
-    }
+const movieText=document.getElementById("extraMovieText");
 
-    movieText.style.opacity=0;
+movieText.textContent=extraMovieScenes[scene];
+movieText.style.opacity=1;
 
-    setTimeout(()=>{
-      movieText.textContent=extraMovieScenes[scene];
-      movieText.style.opacity=1;
-    },700);
+extraMovieTimer=setInterval(()=>{
 
-  },3500);
+scene++;
+
+if(scene>=extraMovieScenes.length){
+
+clearInterval(extraMovieTimer);
+return;
+
 }
+
+movieText.style.opacity=0;
+
+extraMovieTimeout=setTimeout(()=>{
+
+movieText.textContent=extraMovieScenes[scene];
+movieText.style.opacity=1;
+
+},700);
+
+},3500);
+
+}
+
 
 // FINAL GIFT
+
 function extraOpenGift(){
-  const message=document.getElementById("extraGiftMessage");
-  message.style.display="block";
 
-  const gift=document.querySelector(".extra-gift");
-  gift.textContent="💝";
+const message=document.getElementById("extraGiftMessage");
 
-  extraCelebrate();
+message.style.display="block";
+
+const gift=document.querySelector(".extra-gift");
+
+gift.textContent="💝";
+
+extraCelebrate();
+
 }
+
 
 // CELEBRATION
-function extraCelebrate(){
-  const area=document.getElementById("confetti");
-  const symbols=["💗","✨","🌸","🎉","💕"];
 
-  for(let i=0;i<65;i++){
-    const piece=document.createElement("div");
-    piece.className="extra-confetti";
-    piece.textContent=symbols[Math.floor(Math.random()*symbols.length)];
-    piece.style.left=Math.random()*100+"vw";
-    piece.style.fontSize=(15+Math.random()*18)+"px";
-    piece.style.animationDuration=(3+Math.random()*3)+"s";
-    area.appendChild(piece);
-    setTimeout(()=>piece.remove(),6500);
-  }
+function extraCelebrate(){
+
+const area=document.getElementById("confetti");
+
+const symbols=["💗","✨","🌸","🎉","💕"];
+
+for(let i=0;i<65;i++){
+
+const piece=document.createElement("div");
+
+piece.className="extra-confetti";
+
+piece.textContent=
+symbols[Math.floor(Math.random()*symbols.length)];
+
+piece.style.left=Math.random()*100+"vw";
+
+piece.style.fontSize=(15+Math.random()*18)+"px";
+
+piece.style.animationDuration=(3+Math.random()*3)+"s";
+
+area.appendChild(piece);
+
+setTimeout(()=>piece.remove(),6500);
+
 }
+
+}
+
 </script>
 
 </body>
