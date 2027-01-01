@@ -4,639 +4,413 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Harshita ❤️</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+<title>To my favourite person Harshita 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-
+html{scroll-behavior:smooth}
 body{
-  font-family:'Poppins',sans-serif;
-  background:linear-gradient(135deg,#170817,#45132e,#210d27);
-  color:#fff;
-  min-height:100vh;
-  overflow-x:hidden;
+ background:radial-gradient(ellipse at center,#51263f,#301629 60%,#1c0d20);
+ color:#fbe4ed;font-family:Poppins,sans-serif;overflow-x:hidden
 }
-
-.page{
-  display:none;
-  min-height:100vh;
-  padding:35px 18px;
-  text-align:center;
-  position:relative;
-  z-index:2;
+h1,h2,h3,.serif{font-family:"Playfair Display",serif}
+h1{font-size:clamp(30px,8vw,45px);line-height:1.3}
+h2{font-size:clamp(25px,6vw,34px)}
+p{line-height:1.9}
+section{padding:85px 17px;text-align:center;position:relative}
+.container{width:min(100%,680px);margin:auto}
+.subtitle{font-size:15px;color:#e9c9d7;margin:18px auto 35px}
+.card,.open-card{
+ background:linear-gradient(135deg,#ffffff15,#ffffff08);
+ border:1px solid #ffffff30;border-radius:29px;
+ padding:27px 22px;margin:24px auto;
+ backdrop-filter:blur(12px);box-shadow:0 15px 45px #0002
 }
-.page.active{display:flex;flex-direction:column;align-items:center;justify-content:center}
-
-h1,h2{font-weight:400}
-.script{font-family:'Great Vibes',cursive;color:#ffb5d2}
-h1{font-size:clamp(42px,10vw,70px)}
-h2{font-size:clamp(28px,7vw,42px)}
-p{line-height:1.8}
-
-.subtitle{color:#f5c6d9;margin:15px auto;max-width:550px}
-
 button{
-  border:1px solid #ffc0d8;
-  background:linear-gradient(135deg,#ff6b9e,#bd3977);
-  color:white;
-  padding:13px 24px;
-  border-radius:30px;
-  font-family:inherit;
-  font-size:14px;
-  cursor:pointer;
-  margin:9px;
-  box-shadow:0 5px 22px #ff5b963d;
+ border:0;background:linear-gradient(110deg,#ff8fb8,#ffd0ae);
+ color:#482036;padding:15px 24px;border-radius:40px;
+ font-size:15px;font-weight:600;font-family:Poppins,sans-serif;
+ cursor:pointer;margin:10px 5px
 }
 button:active{transform:scale(.97)}
-
-.glass{
-  background:#ffffff10;
-  border:1px solid #ffffff30;
-  border-radius:22px;
-  padding:25px;
-  width:min(100%,550px);
-  backdrop-filter:blur(12px);
-  box-shadow:0 12px 40px #0004;
+.music{
+ position:fixed;right:12px;top:12px;z-index:30;
+ background:#ffffff18;color:white;border:1px solid #ffffff44;
+ padding:11px 17px;font-weight:400
 }
-
-input,textarea{
-  width:100%;
-  border:1px solid #ffc0d855;
-  background:#ffffff12;
-  color:white;
-  border-radius:13px;
-  padding:14px;
-  font:inherit;
-  margin:12px 0;
-  outline:none;
-}
-input::placeholder,textarea::placeholder{color:#e8b7cb}
-textarea{min-height:120px;resize:vertical}
-
-.heart{
-  position:fixed;
-  bottom:-30px;
-  animation:floatUp linear forwards;
-  pointer-events:none;
-  z-index:1;
-}
-@keyframes floatUp{
-  to{transform:translateY(-110vh) rotate(30deg);opacity:0}
-}
-
-.petals{
-  position:fixed;
-  top:-20px;
-  pointer-events:none;
-  z-index:1;
-  animation:fall linear forwards;
-}
-@keyframes fall{
-  to{transform:translateY(110vh) rotate(500deg);opacity:0}
-}
-
-.nav{margin-top:22px}
-.small{font-size:12px;color:#e9b9cd}
-
-.letter-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
-  width:min(100%,650px);
-  margin-top:22px;
-}
-.envelope{
-  border:1px solid #ffbad4;
-  background:linear-gradient(145deg,#68213f,#35152f);
-  border-radius:15px;
-  padding:19px 8px;
-  min-height:110px;
-  cursor:pointer;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  gap:7px;
-  transition:.25s;
-}
-.envelope:active{transform:scale(.96)}
-.envelope span:first-child{font-size:27px}
-.envelope span:last-child{font-size:12px;color:#ffd5e4}
-
-.letter-paper{
-  background:#fff0f5;
-  color:#632343;
-  border-radius:18px;
-  padding:25px 20px;
-  width:min(100%,550px);
-  text-align:left;
-  box-shadow:0 10px 40px #0005;
-}
-.letter-paper h2{
-  color:#a83265;
-  font-family:'Great Vibes',cursive;
-  text-align:center;
-  margin-bottom:15px;
-}
-.letter-paper p{white-space:pre-line}
-
-.countdown{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:9px;
-  margin:25px 0;
-}
-.timebox{
-  background:#ffffff14;
-  border:1px solid #ffffff30;
-  padding:15px 5px;
-  border-radius:15px;
-}
-.timebox strong{display:block;font-size:25px;color:#ffb5d2}
-.timebox span{font-size:10px;color:#f4c6d8}
-
-.cake{font-size:90px;margin:15px;animation:bob 2s infinite ease-in-out}
-@keyframes bob{50%{transform:translateY(-9px)}}
-
-.candle{font-size:27px;animation:flicker .5s infinite alternate}
-@keyframes flicker{to{filter:brightness(1.5);transform:scale(1.08)}}
-
-#musicButton{position:fixed;right:12px;bottom:12px;z-index:5}
+.small{font-size:12px;color:#dcb9c9}
 .hidden{display:none!important}
-
-@media(max-width:380px){
-  .letter-grid{gap:8px}
-  .envelope{padding:14px 5px}
-  .countdown{gap:5px}
-  .timebox strong{font-size:20px}
+#lock{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+#lock .card{width:min(100%,450px)}
+input,textarea{
+ width:100%;padding:15px;border-radius:15px;
+ background:#ffffff12;border:1px solid #ffffff40;
+ color:white;font:inherit;margin:15px 0;outline:none
+}
+input::placeholder,textarea::placeholder{color:#d9b6c7}
+textarea{min-height:120px;resize:vertical}
+#main{display:none}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:35px 0}
+.time{border:1px solid #ffffff35;background:#ffffff13;border-radius:24px;padding:20px 4px}
+.time strong{font-size:clamp(23px,6vw,35px);display:block}
+.time span{font-size:11px;color:#e8c7d6}
+.cake{font-size:100px;margin:35px auto 15px;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.open-card{text-align:left;padding:25px}
+.open-card h3{font-size:21px;line-height:1.5}
+.open-card p{margin:8px 0;color:#e8cbd8}
+.letter-body{
+ margin-top:18px;padding:20px;border-radius:18px;
+ background:#ffffff12;white-space:pre-line;color:#ffe1ed;line-height:2
+}
+.quality{padding:30px 22px}
+.quality .emoji{font-size:40px;margin-bottom:12px}
+.quality h3{font-size:23px;margin:12px}
+.starbox{padding:35px 15px}
+.stars{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin:35px 0}
+.star{background:none;color:#ffe6a8;font-size:35px;padding:8px;margin:0;box-shadow:none}
+.reason-text{font-family:"Playfair Display",serif;font-size:24px;margin:22px 0;min-height:65px}
+.gift{font-size:105px;cursor:pointer;display:block;margin:25px auto;animation:bob 2s infinite}
+.footer{padding:55px 15px;text-align:center;color:#e6b8cc}
+#movieText{transition:opacity .4s}
+.final-heart{font-size:80px;animation:bob 2s infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+.float{position:fixed;top:-30px;pointer-events:none;z-index:1;animation:fall linear forwards}
+@media(max-width:420px){
+ section{padding:72px 15px}
+ .card,.open-card{padding:23px 17px}
+ .countdown{gap:7px}
+ .time{padding:16px 3px;border-radius:20px}
+ .time span{font-size:9px}
 }
 </style>
 </head>
-
 <body>
 
-<!-- PASSWORD SCREEN -->
-<section class="page active" id="lock">
-  <div class="glass">
-    <div style="font-size:42px">💌</div>
-    <h1 class="script">A little surprise...</h1>
-    <p class="subtitle">Someone has created a little world just for you. ❤️</p>
-    <input type="password" id="passwordInput" placeholder="Enter your secret password">
-    <button onclick="unlock()">Unlock My Surprise 💗</button>
-    <p class="small" id="error"></p>
-  </div>
-</section>
-
-<!-- HOME -->
-<section class="page" id="home">
-  <div style="font-size:38px">🌹 ✨ 💗</div>
-  <h1 class="script">For My Favourite Person</h1>
-  <h2>Harshita ❤️</h2>
-  <p class="subtitle">A little world, a thousand feelings, and 23 little letters made with love.</p>
-  <div class="glass">
-    <p>Some surprises are not bought. They are made with time, care and lots of feelings.</p>
-    <p class="script" style="font-size:32px;margin-top:15px">And this one is just for you...</p>
-  </div>
-  <button onclick="showPage('story')">Begin Our Little Story ✨</button>
-</section>
-
-<!-- STORY -->
-<section class="page" id="story">
-  <h1 class="script">A Little Effort, A Lot of Love</h1>
-  <div class="glass">
-    <p>
-      Is chhoti si website ke peeche kai din ki mehnat,
-      ideas, coding aur bahut saari feelings hain.
-      <br><br>
-      Har chhoti detail ko special banane ki koshish ki,
-      kyunki tumhara birthday mere liye bhi special hai.
-      <br><br>
-      Ye sirf ek website nahi...
-      meri taraf se tumhare liye ek chhota sa surprise hai. ❤️
-    </p>
-  </div>
-  <button onclick="showPage('letters')">Open Your Love Letters 💌</button>
-</section>
-
-<!-- LETTER COLLECTION -->
-<section class="page" id="letters">
-  <h1 class="script">Little Letters For You</h1>
-  <p class="subtitle">Har envelope mein ek alag feeling hai. Ek-ek karke open karna. 💗</p>
-  <div class="letter-grid" id="letterGrid"></div>
-  <div class="nav">
-    <button onclick="showPage('countdown')">Birthday Countdown 🎂</button>
-    <button onclick="showPage('home')">Home</button>
-  </div>
-</section>
-
-<!-- OPEN LETTER -->
-<section class="page" id="reading">
-  <div class="letter-paper">
-    <h2 id="letterTitle"></h2>
-    <p id="letterContent"></p>
-  </div>
-  <div class="nav">
-    <button onclick="changeLetter(-1)">← Previous</button>
-    <button onclick="changeLetter(1)">Next →</button>
-  </div>
-  <button onclick="showPage('letters')">Back to All Letters 💌</button>
-</section>
-
-<!-- COUNTDOWN -->
-<section class="page" id="countdown">
-  <h1 class="script">Your Special Day</h1>
-  <h2>9 January 🎂</h2>
-  <p class="subtitle">A little countdown to a very special day.</p>
-  <div class="glass">
-    <div class="countdown">
-      <div class="timebox"><strong id="days">00</strong><span>DAYS</span></div>
-      <div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div>
-      <div class="timebox"><strong id="minutes">00</strong><span>MINUTES</span></div>
-      <div class="timebox"><strong id="seconds">00</strong><span>SECONDS</span></div>
-    </div>
-    <p class="script" style="font-size:30px">Counting moments to celebrate you ❤️</p>
-  </div>
-  <button onclick="showPage('cake')">There's a Cake For You 🎂</button>
-  <button onclick="showPage('letters')">Read Letters 💌</button>
-</section>
-
-<!-- CAKE -->
-<section class="page" id="cake">
-  <h1 class="script">A Cake Just For You</h1>
-  <p class="subtitle">A little birthday magic is waiting here...</p>
-  <div class="glass">
-    <div class="candle" id="candles">🕯️ 🕯️ 🕯️</div>
-    <div class="cake" id="cakeEmoji">🎂</div>
-    <h2 class="script">Happy Birthday, Harshita!</h2>
-    <p>Close your eyes, make a wish and let your heart choose. ✨</p>
-    <button onclick="blowCandles()">Blow The Candles 🕯️</button>
-    <p class="small" id="candleMessage"></p>
-  </div>
-  <button onclick="showPage('wish')">Make Your Wish 💗</button>
-</section>
-
-<!-- WISH -->
-<section class="page" id="wish">
-  <h1 class="script">Make A Wish...</h1>
-  <div class="glass">
-    <div style="font-size:42px">✨ 🌙 💗</div>
-    <h2 class="script">Jo dil mein aaye, likh do...</h2>
-    <p class="subtitle">Ye little wish box tumhare liye hai. Apni wish yahan likh sakti ho.</p>
-    <textarea id="wishText" placeholder="My little wish is..."></textarea>
-    <button onclick="saveWish()">Keep My Wish 💌</button>
-    <p id="wishMessage" class="subtitle"></p>
-  </div>
-  <button onclick="showPage('final')">One Last Surprise ❤️</button>
-</section>
-
-<!-- FINAL -->
-<section class="page" id="final">
-  <div style="font-size:42px">❤️ 🌹 ❤️</div>
-  <h1 class="script">One Last Thing...</h1>
-  <div class="glass">
-    <p>
-      Harshita,
-      <br><br>
-      I hope tumhari life hamesha khushiyon,
-      pyaari memories aur beautiful moments se bhari rahe.
-      <br><br>
-      Tumhari smile bani rahe, tumhare dreams poore hon,
-      aur tum kabhi apni value bhoolna mat.
-      <br><br>
-      Thank you for being you.
-      <br><br>
-      Ye chhoti si website tumhare liye ek reminder hai
-      ki tum special ho aur tumhari khushi matter karti hai.
-    </p>
-    <h2 class="script" style="margin-top:25px">Happy Birthday, Harshita! 💗</h2>
-    <p style="text-align:center;margin-top:15px">With lots of love ❤️</p>
-  </div>
-  <button onclick="showPage('home')">Experience It Again ✨</button>
-</section>
-
-<button id="musicButton" onclick="toggleMusic()">🎵 Play Music</button>
+<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Music: Off</button>
 <audio id="music" loop>
-  <source src="love-me.mp3" type="audio/mpeg">
+ <source src="love-me.mp3" type="audio/mpeg">
 </audio>
 
+<!-- PASSWORD SCREEN -->
+<div id="lock">
+ <div class="card" style="text-align:center">
+  <div style="font-size:50px">💌</div>
+  <h1>A little surprise...</h1>
+  <p class="subtitle">Only someone special can enter this little world. 💗</p>
+  <input type="password" id="pass" placeholder="Enter your secret password">
+  <button onclick="unlock()">Unlock My Surprise 💗</button>
+  <p id="error" class="small"></p>
+ </div>
+</div>
+
+<main id="main">
+
+<!-- 1. COUNTDOWN -->
+<section id="birthday">
+ <div class="container">
+  <h1>Tumhare special day ka<br>countdown 🎀</h1>
+  <p class="subtitle">Bas ab tumhare birthday ka intezaar hai...</p>
+  <div class="countdown">
+   <div class="time"><strong id="days">00</strong><span>DAYS</span></div>
+   <div class="time"><strong id="hours">00</strong><span>HOURS</span></div>
+   <div class="time"><strong id="minutes">00</strong><span>MINUTES</span></div>
+   <div class="time"><strong id="seconds">00</strong><span>SECONDS</span></div>
+  </div>
+  <div class="cake">🎂</div>
+  <h2>Ek wish maango lo, Harshita 💗</h2>
+  <p class="subtitle">Dua hai tumhari har achhi wish poori ho. Tumhari life mein hamesha khushiyan, sukoon aur pyaar bana rahe.</p>
+  <button onclick="document.getElementById('wish').scrollIntoView()">Make a Wish ✨</button>
+ </div>
+</section>
+
+<!-- 2. FIVE SPECIAL LOVE LETTERS -->
+<section id="loveLetters">
+ <div class="container">
+  <h1>Mere dil se tumhare naam 💌</h1>
+  <p class="subtitle">Kuch baatein jo main tumse kehna chahta hoon. Aaram se padhna...</p>
+  <div id="specialCards"></div>
+ </div>
+</section>
+
+<!-- 3. FIFTEEN OPEN WHEN LETTERS -->
+<section id="openWhen">
+ <div class="container">
+  <h1>Open When... 💌</h1>
+  <p class="subtitle">Har letter ek alag feeling ke liye, sirf tumhare naam.</p>
+  <div id="openCards"></div>
+ </div>
+</section>
+
+<!-- 4. QUALITIES -->
+<section id="qualities">
+ <div class="container">
+  <h1>Tumhari kuch baatein jo mujhe pasand hain 🌷</h1>
+  <p class="subtitle">Tumhari bahut si chhoti-chhoti baatein hain jo tumhe special banati hain.</p>
+  <div class="card quality">
+   <div class="emoji">🌷</div><h3>Tumhari smile</h3>
+   <p>Tumhari smile mein kuch toh alag baat hai. Bas aise hi muskurati rehna, kyunki tumhari khushi sach mein bahut matter karti hai.</p>
+  </div>
+  <div class="card quality">
+   <div class="emoji">✨</div><h3>Tumhara nature</h3>
+   <p>Tumhara baat karne ka tareeka, tumhari expressions aur tumhari chhoti-chhoti aadatein tumhe aur bhi special banati hain.</p>
+  </div>
+  <div class="card quality">
+   <div class="emoji">🦋</div><h3>Tumhari cuteness</h3>
+   <p>Kabhi tumhari baatein, kabhi tumhara reaction aur kabhi tumhara woh cute sa andaaz... honestly, tumhe compliment karne ke liye words kam pad jaate hain. 🙈</p>
+  </div>
+  <div class="card quality">
+   <div class="emoji">💗</div><h3>Tumhara apna andaaz</h3>
+   <p>Tum jaisi ho, waise hi unique ho. Apni ye pyaari si personality hamesha banaye rakhna.</p>
+  </div>
+  <div class="card quality">
+   <div class="emoji">🌹</div><h3>Tumhari little habits</h3>
+   <p>Tumhari random baatein, tumhari hasi aur tumhare expressions... ye chhoti-chhoti cheezein hi toh memories ko beautiful banati hain.</p>
+  </div>
+ </div>
+</section>
+
+<!-- 5. WISHES -->
+<section id="wish">
+ <div class="container">
+  <h1>A Sky Full of Wishes ⭐</h1>
+  <p class="subtitle">Har star par tumhare liye ek special wish chhupi hai.</p>
+  <div class="card starbox">
+   <div class="stars" id="stars"></div>
+   <h2 id="starTitle" style="font-size:24px">Choose a star and discover your wish... 💫</h2>
+   <p id="starText" class="subtitle"></p>
+  </div>
+  <div class="card">
+   <h2>Ek wish apne dil se bhi likho 💗</h2>
+   <p class="subtitle">Jo dil mein aaye, yahan likh do...</p>
+   <textarea id="wishInput" placeholder="My little wish is..."></textarea>
+   <button onclick="saveWish()">Keep My Wish 💌</button>
+   <p id="wishResult" class="subtitle"></p>
+   <p class="small">Tumhari wish is page par hi rahegi; kahin send nahi hogi.</p>
+  </div>
+ </div>
+</section>
+
+<!-- 6. REASONS -->
+<section id="reasons">
+ <div class="container">
+  <h1>20 Reasons Why You Are Special ❤️</h1>
+  <p class="subtitle">20 chhoti-chhoti baatein jo tumhe mere liye special banati hain.</p>
+  <div class="card" style="padding:42px 20px">
+   <p class="serif" style="font-size:23px">Tap below to discover your first reason... 💗</p>
+   <div class="reason-text" id="reasonText"></div>
+   <button onclick="nextReason()">Discover a Reason ❤️</button>
+   <p id="reasonCount" style="margin-top:15px">0 / 20</p>
+  </div>
+ </div>
+</section>
+
+<!-- 7. MOVIE -->
+<section id="movie">
+ <div class="container">
+  <h1>A Little Movie About You 🎬</h1>
+  <p class="subtitle">A few words, a few feelings and a story dedicated to you.</p>
+  <div class="card" style="padding:48px 20px">
+   <p id="movieText" class="serif" style="font-size:25px;line-height:1.8">Every beautiful story has someone special...</p>
+   <button onclick="playMovie()">Play Our Little Movie 🎞️</button>
+  </div>
+ </div>
+</section>
+
+<!-- 8. GIFT -->
+<section id="giftSection">
+ <div class="container">
+  <h1>Your Final Little Gift 🎁</h1>
+  <p class="subtitle">Ek last surprise jo sirf tumhare liye hai...</p>
+  <div class="card">
+   <span class="gift" onclick="openGift()">🎁</span>
+   <p class="serif" style="font-size:23px">Tap the gift to open your surprise.</p>
+   <div id="giftMessage" class="hidden">
+    <h2>For You, Harshita ❤️</h2>
+    <p class="gift-message">
+Pata hai, is chhoti si website ko banane mein bahut saari chhoti-chhoti details aur feelings lagi hain.
+
+Main chahta tha ki tumhare birthday par tumhe kuch aisa mile jo thoda alag ho.
+
+Har letter, har wish aur har surprise ke peeche bas ek hi thought tha...
+
+Tumhari smile. Tumhari happiness.
+
+I hope tumhe ye little surprise pasand aaye. 💗
+    </p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 9. LITTLE MEMORY -->
+<section id="memory">
+ <div class="container">
+  <h1>A Little Memory Wall 🌸</h1>
+  <p class="subtitle">Kuch simple moments jo dil ke kareeb hain.</p>
+  <div class="card quality">
+   <div class="emoji">💬</div>
+   <h3>Our little conversations</h3>
+   <p>Kabhi random baatein, kabhi silly jokes, kabhi bina kisi reason ke hasi... simple moments bhi kitne special ho sakte hain.</p>
+  </div>
+  <div class="card quality">
+   <div class="emoji">🌙</div>
+   <h3>Little things I remember</h3>
+   <p>Kuch baatein shayad tum bhool jao, lekin unki sweetness kabhi-kabhi mere chehre par smile le aati hai.</p>
+  </div>
+  <div class="card quality">
+   <div class="emoji">🦋</div>
+   <h3>More beautiful moments ahead</h3>
+   <p>Umeed hai aage bhi bahut saari achhi memories, laughter aur beautiful moments milenge.</p>
+  </div>
+ </div>
+</section>
+
+<!-- 10. FINAL SURPRISE -->
+<section id="finalSurprise">
+ <div class="container">
+  <h1>The Last Surprise 💝</h1>
+  <p class="subtitle">Harshita, this one is from the heart...</p>
+  <div class="card" style="padding:40px 22px">
+   <div class="final-heart">💗</div>
+   <h2 class="serif">One last thing...</h2>
+   <p class="subtitle">Tap below. There's something I really wanted you to read.</p>
+   <button onclick="revealFinal()">Open My Heart 💌</button>
+   <div id="finalMessage" class="hidden">
+    <h2 style="margin:25px 0">Dear Harshita, 🌹</h2>
+    <p class="gift-message">
+Tum shayad kabhi imagine bhi nahi karogi ki tumhari chhoti-chhoti baatein mere liye kitni special hain.
+
+Tumhari smile, tumhari cute si expressions, tumhara woh pyaara sa andaaz aur tumhari random baatein... in sab mein ek alag hi sweetness hai.
+
+Main har baar perfect words nahi dhoondh pata, lekin itna zaroor kehna chahta hoon ki tumhari happiness mere liye important hai.
+
+Jab tum khush hoti ho toh achha lagta hai. Jab tum apne dreams ke liye excited hoti ho toh aur bhi achha lagta hai.
+
+Main chahta hoon tum life mein bahut aage badho, apne saare dreams poore karo aur hamesha khud par proud feel karo.
+
+Aur haan, ek baat...
+
+Tumhari cuteness ka koi competition nahi hai. Aur tumhara blush karna toh alag hi level ka cute hoga. 🙈😂
+
+Thank you for being you.
+
+Happy Birthday, Harshita! ❤️
+
+May your life always be filled with happiness, peace, laughter and beautiful memories.
+
+With lots of love,
+Someone who wishes to see you smile. 💗
+    </p>
+    <div style="font-size:45px;margin-top:25px">🌷💗🌹</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="footer">
+ <h2>Made with lots of love 💗</h2>
+ <p>For Harshita, always special. 🌷</p>
+</div>
+</main>
+
 <script>
-const PASSWORD = "22/09/2026";
-
-const letters = [
-{
-title:"Meri Favourite Smile ❤️",
-text:`Harshita, pata hai tumhari smile mein kuch toh alag hai.
-
-Tumhari ek chhoti si smile mera poora mood achha kar sakti hai. Kabhi-kabhi mann karta hai bas tumhe dekhta rahun aur sochta rahun ki meri life mein tum kitni special ho.
-
-Bas aise hi hamesha smile karti rehna. 💗`
-},
-{
-title:"Tum Meri Favourite Notification Ho 🙈",
-text:`Phone par hazaar notifications aa sakti hain, lekin tumhara ek message sabse special lagta hai.
-
-Tumhara naam screen par aate hi automatically smile aa jaati hai.
-
-Ab batao, itni special notification aur kahan milegi? 😂❤️`
-},
-{
-title:"Ek Chhoti Si Confession 💌",
-text:`Main shayad har baar words mein express nahi kar pata, lekin tumhari care karna, tumhari baatein sunna aur tumhe khush dekhna mere liye bahut मायने रखता है.
-
-Tumhe perfect hone ki zaroorat nahi. Tum jaisi ho, waise hi special ho. ❤️`
-},
-{
-title:"Tumhari Ek Alag Si Baat 🌷",
-text:`Tumhari baaton mein ek alag si sweetness hai.
-
-Kabhi tumhari chhoti-chhoti baatein bhi mere din ko memorable bana deti hain.
-
-Shayad tumhe khud nahi pata ki tum kitni pyaari ho. 💗`
-},
-{
-title:"Meri Favourite Person",
-text:`Duniya mein bahut log milte hain, lekin kuch log apni alag jagah bana lete hain.
-
-Tum unhi mein se ek ho.
-
-Tumhari presence, tumhari baatein aur tumhari smile mere liye bahut special hain. ❤️`
-},
-{
-title:"Jab Tum Pareshan Ho",
-text:`Agar kabhi tumhara din achha na ho, toh yaad rakhna ki tumhe har waqt strong banne ki zaroorat nahi.
-
-Kabhi rest karna, kabhi apne liye time nikalna aur kabhi bas dil ki baat keh dena.
-
-Tumhari feelings important hain. 💗`
-},
-{
-title:"Ek Chhota Sa Thank You",
-text:`Thank you meri life mein apni jagah banane ke liye.
-
-Thank you apni baatein share karne ke liye.
-
-Aur thank you un chhote-chhote moments ke liye jo bina kisi planning ke beautiful ban jaate hain. ❤️`
-},
-{
-title:"Tumhari Hansi",
-text:`Tumhari hansi sun kar ek ajeeb si happiness milti hai.
-
-Meri ek request hai: apni smile ko kabhi chhupana mat.
-
-Aur haan, kabhi-kabhi meri silly jokes par bhi hans diya karna. 😂💗`
-},
-{
-title:"A Little Compliment",
-text:`Tumhari beauty sirf tumhari smile tak limited nahi hai.
-
-Tumhara nature, tumhari baatein aur tumhara apna andaaz tumhe aur bhi special banata hai.
-
-Never forget how lovely you are. 🌹`
-},
-{
-title:"Meri Chhoti Si Dua",
-text:`Meri wish hai ki tumhari life mein itni khushiyan aayein ki tumhe har din smile karne ki wajah mile.
-
-Tumhare dreams poore hon aur tum apne aap par hamesha proud feel karo.
-
-You deserve happiness. ❤️`
-},
-{
-title:"Tum Aur Main",
-text:`Har conversation perfect ho, ye zaroori nahi.
-
-Kabhi hasi, kabhi nok-jhok, kabhi silly baatein...
-
-Ye chhote moments hi toh memories banate hain.
-
-Aur mujhe ye memories bahut pyaari lagti hain. 💗`
-},
-{
-title:"Ek Honest Feeling",
-text:`Kabhi-kabhi mere paas tumhare liye bahut kuch kehne ko hota hai, lekin words kam pad jaate hain.
-
-Isliye ye website banayi.
-
-Taaki meri feelings ek jagah tum tak pahunch sakein. ❤️`
-},
-{
-title:"A Little Reminder",
-text:`Tum kisi se kam nahi ho.
-
-Apne dreams follow karna, apni khushi ka dhyan rakhna aur khud par believe karna.
-
-Tumhari apni ek beautiful journey hai. 🌷`
-},
-{
-title:"Meri Favourite Chat",
-text:`Kabhi random topic, kabhi serious baat, kabhi bina matlab ki chatting...
-
-Pata nahi kaise, lekin tumse baat karte hue time ka pata hi nahi chalta.
-
-Aur haan, late replies ka hisaab kabhi-kabhi maaf bhi kar diya karo. 😂`
-},
-{
-title:"A Little Hug In Words",
-text:`Jab bhi tumhe lage ki din thoda difficult hai, toh ye letter padh lena.
-
-Ek chhoti si reminder: tum important ho, tumhari feelings important hain aur tumhari happiness bhi.
-
-Take care of yourself. ❤️`
-},
-{
-title:"Tumhari Chhoti Khushiyan",
-text:`Mujhe umeed hai tumhe life mein woh saari chhoti-badi khushiyan milen jo tum chahti ho.
-
-Favourite songs, beautiful places, endless laughter aur lovely memories.
-
-May life be kind to you. 💗`
-},
-{
-title:"A Funny Promise 😂",
-text:`Main promise toh nahi karunga ki main hamesha serious rahunga.
-
-Kyunki meri silly harkatein toh chalti rahengi.
-
-Lekin itna zaroor hai ki tumhari smile ko important samjhunga.
-
-Ab zyada blush mat karna! 🙈`
-},
-{
-title:"You Are Special",
-text:`Tumhe baar-baar prove karne ki zaroorat nahi ki tum special ho.
-
-Tum apne aap mein enough ho.
-
-Apni individuality ko kabhi mat khona.
-
-Stay the lovely person you are. ❤️`
-},
-{
-title:"Ek Beautiful Memory",
-text:`Kabhi-kabhi simple moments bhi dil ke kareeb reh jaate hain.
-
-Ek conversation, ek smile, ek random joke...
-
-Mujhe umeed hai aage bhi bahut saari beautiful memories banengi. 🌹`
-},
-{
-title:"Meri Favourite Wish",
-text:`Agar main tumhare liye ek wish maang sakta, toh bas itna chahta ki tum hamesha khush raho.
-
-Tumhare chehre par smile rahe aur tum apni life ko apne tareeke se enjoy karo.
-
-That's my little wish for you. 💗`
-},
-{
-title:"A Little More Love",
-text:`Harshita, tumhari ek baat mujhe bahut achhi lagti hai: tum apne andaaz mein alag ho.
-
-Tumhari personality ki ye uniqueness hamesha bani rahe.
-
-Keep shining, keep smiling. ❤️`
-},
-{
-title:"This One Is For You",
-text:`Ye letter bhi tumhare liye, ye website bhi tumhare liye aur ismein chhupi har little detail bhi tumhare liye.
-
-I hope jab bhi tum ise dekho, tumhare chehre par ek pyaari si smile aa jaaye.
-
-That's all I wanted. 💌`
-},
-{
-title:"Aakhri Letter, Par Feelings Nahi",
-text:`Harshita,
-
-23 letters likhne ke baad bhi shayad bahut kuch kehna baaki reh gaya.
-
-Lekin ek baat hamesha yaad rakhna: tumhari khushi, tumhari smile aur tumhara apna hona bahut precious hai.
-
-Happy Birthday in advance, meri favourite person! ❤️🌹`
-}
-];
-
-let currentLetter = 0;
-
-function showPage(id){
-  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  window.scrollTo({top:0,behavior:'smooth'});
-}
+const PASSWORD="22/09/2026";
 
 function unlock(){
-  const value=document.getElementById('passwordInput').value;
-  if(value===PASSWORD){
-    showPage('home');
-    const music=document.getElementById('music');
-    music.play().then(()=>{
-      document.getElementById('musicButton').textContent='⏸ Pause Music';
-    }).catch(()=>{});
-  }else{
-    document.getElementById('error').textContent='Wrong password. Try again 💗';
-  }
+ if(document.getElementById("pass").value===PASSWORD){
+  document.getElementById("lock").style.display="none";
+  document.getElementById("main").style.display="block";
+  window.scrollTo(0,0);
+ }else{
+  document.getElementById("error").textContent="Wrong password. Try again 💗";
+ }
 }
-
-document.getElementById('passwordInput').addEventListener('keydown',e=>{
-  if(e.key==='Enter')unlock();
+document.getElementById("pass").addEventListener("keydown",e=>{
+ if(e.key==="Enter")unlock();
 });
 
-function buildLetters(){
-  const grid=document.getElementById('letterGrid');
-  grid.innerHTML='';
-  letters.forEach((letter,index)=>{
-    const card=document.createElement('div');
-    card.className='envelope';
-    card.innerHTML=`<span>💌</span><span>Letter ${index+1}</span><span>${letter.title}</span>`;
-    card.onclick=()=>openLetter(index);
-    grid.appendChild(card);
-  });
-}
-
-function openLetter(index){
-  currentLetter=index;
-  document.getElementById('letterTitle').textContent=letters[index].title;
-  document.getElementById('letterContent').textContent=letters[index].text;
-  showPage('reading');
-}
-
-function changeLetter(direction){
-  let next=currentLetter+direction;
-  if(next<0)next=letters.length-1;
-  if(next>=letters.length)next=0;
-  openLetter(next);
-}
-
 function toggleMusic(){
-  const music=document.getElementById('music');
-  const btn=document.getElementById('musicButton');
-  if(music.paused){
-    music.play().then(()=>btn.textContent='⏸ Pause Music').catch(()=>{});
-  }else{
-    music.pause();
-    btn.textContent='🎵 Play Music';
-  }
+ const m=document.getElementById("music");
+ if(m.paused){
+  m.play().then(()=>document.getElementById("musicBtn").textContent="♫ Music: On").catch(()=>{});
+ }else{
+  m.pause();
+  document.getElementById("musicBtn").textContent="♫ Music: Off";
+ }
 }
 
-function updateCountdown(){
-  const now=new Date();
-  let target=new Date(now.getFullYear(),0,9,0,0,0);
-  if(now>=target)target=new Date(now.getFullYear()+1,0,9,0,0,0);
-  const diff=target-now;
-  const values={
-    days:Math.floor(diff/86400000),
-    hours:Math.floor(diff/3600000)%24,
-    minutes:Math.floor(diff/60000)%60,
-    seconds:Math.floor(diff/1000)%60
-  };
-  Object.keys(values).forEach(key=>{
-    document.getElementById(key).textContent=String(values[key]).padStart(2,'0');
-  });
+/* COUNTDOWN TO NEXT JANUARY 9 */
+function countdown(){
+ const now=new Date();
+ let target=new Date(now.getFullYear(),0,9,0,0,0);
+ if(now>=target)target=new Date(now.getFullYear()+1,0,9,0,0,0);
+ const diff=target-now;
+ const values={
+  days:Math.floor(diff/86400000),
+  hours:Math.floor(diff/3600000)%24,
+  minutes:Math.floor(diff/60000)%60,
+  seconds:Math.floor(diff/1000)%60
+ };
+ Object.keys(values).forEach(k=>{
+  document.getElementById(k).textContent=String(values[k]).padStart(2,"0");
+ });
+}
+countdown();
+setInterval(countdown,1000);
+
+/* LETTER CARD BUILDER */
+function makeLetter(title,preview,body){
+ const div=document.createElement("div");
+ div.className="open-card";
+ const heading=document.createElement("h3");
+ heading.textContent=title;
+ const desc=document.createElement("p");
+ desc.textContent=preview;
+ const btn=document.createElement("button");
+ btn.textContent="Letter kholo 💌";
+ const content=document.createElement("div");
+ content.className="letter-body hidden";
+ content.textContent=body;
+ btn.onclick=()=>{
+  content.classList.toggle("hidden");
+  btn.textContent=content.classList.contains("hidden")?"Letter kholo 💌":"Letter band karo 💗";
+ };
+ div.append(heading,desc,btn,content);
+ return div;
 }
 
-function blowCandles(){
-  document.getElementById('candles').textContent='✨ 💨 ✨';
-  document.getElementById('candleMessage').textContent='Your wish is yours. May it bring you happiness! ❤️';
-}
+/* FIVE SPECIAL LETTERS */
+const special=[
+["Letter 01 — Tumhari Cuteness 🙈","Kuch baatein hain jo shayad main roz nahi keh pata...","Harshita,\n\nPata hai tumhari cuteness ka sabse funny part kya hai? Shayad tumhe khud bhi nahi pata ki tum kitni cute ho. Tumhari expressions, tumhari baatein aur tumhara woh pyaara sa andaaz... sab kuch alag hi hai.\n\nKabhi-kabhi toh compliment karne ke liye words hi nahi milte. Bas itna keh sakta hoon ki tumhari smile dekhkar automatically smile aa jaati hai.\n\nAur haan, ab itna padhkar blush mat karna... ya phir kar bhi lo. 🙈💗"],
+["Letter 02 — Meri Favourite Smile 🌷","Tumhari smile ki baat hi kuch aur hai...","Tumhari smile meri favourite cheezon mein se ek hai. Tum jab smile karti ho toh sab kuch thoda aur beautiful lagne lagta hai.\n\nKabhi-kabhi ek chhoti si smile bhi poora mood achha kar deti hai. Bas aise hi muskurati rehna.\n\nAur agar kabhi reason na mile smile karne ka, toh ye letter padh lena. ❤️"],
+["Letter 03 — Tumhari Aankhein Aur Expressions 🦋","Kuch expressions words se zyada keh jaate hain...","Tumhare expressions ki baat hi alag hai. Kabhi surprise, kabhi excitement, kabhi cute sa reaction... tumhare face par har little expression apni story sunata hai.\n\nMain shayad har baar notice karna express nahi karta, par tumhari ye little things genuinely special lagti hain.\n\nAur tumhara sharmana? Bas uski toh baat hi mat karo. 🙈"],
+["Letter 04 — Tum Meri Favourite Notification Ho 📱","Tumhara naam screen par aate hi...","Phone par kitni bhi notifications aa jaayein, lekin tumhara naam dekhne ki baat hi alag hai.\n\nKabhi message padhne se pehle hi smile aa jaati hai. Tumhari random baatein bhi kabhi-kabhi din ka best part ban jaati hain.\n\nAb itni special notification ka reply late kaise kar sakta hoon? 😂💗"],
+["Letter 05 — Ek Chhoti Si Confession ❤️","Kuch feelings jo main har baar keh nahi pata...","Harshita,\n\nMain shayad har baar words mein express nahi kar pata, lekin tumhari care karna, tumhari baatein sunna aur tumhe khush dekhna mere liye bahut matter karta hai.\n\nTumhe perfect hone ki zaroorat nahi. Tum jaisi ho, waise hi lovely ho.\n\nApne dreams follow karna, apna khayal rakhna aur apni smile kabhi mat khona. ❤️"]
+];
+special.forEach(x=>document.getElementById("specialCards").appendChild(makeLetter(...x)));
 
-function saveWish(){
-  const wish=document.getElementById('wishText').value.trim();
-  const msg=document.getElementById('wishMessage');
-  if(!wish){
-    msg.textContent='Pehle apni little wish likho. 💗';
-    return;
-  }
-  msg.textContent='Your wish has been kept in this little moment. ✨❤️';
-}
+/* FIFTEEN OPEN WHEN LETTERS */
+const openWhen=[
+["💗 Open when you are sad","Ek chhoti si baat tumhare liye...","Harshita, agar kabhi tum sad feel karo toh yaad rakhna ki har din same nahi hota. Tumhe har waqt strong rehne ki zaroorat nahi. Apne aap ko time dena, rest karna aur yaad rakhna ki tumhari feelings important hain. ❤️"],
+["🌙 Open when you miss me","Jab meri yaad aaye...","Agar kabhi meri yaad aaye toh ye letter padh lena. Achhi memories aur pyaari baatein hamesha yaad reh sakti hain. Umeed hai ye padhkar tumhare face par ek little smile aa jaaye. 💗"],
+["🌸 Open when you need a smile","Ek smile toh banti hai!","Ek chhoti si request: smile karo! Haan, abhi. Aur agar smile nahi aa rahi toh meri silly harkatein yaad kar lena. 😂"],
+["🦋 Open when you doubt yourself","Ek reminder tumhari value ke liye...","Tum capable ho, tum important ho aur tumhare dreams matter karte hain. Apne aap par believe rakhna. Tumhe kisi aur jaisa banne ki zaroorat nahi. ❤️"],
+["❤️ Open when you want to feel loved","Ek message mere dil se...","Tum special ho. Tumhari chhoti baatein, tumhari smile aur tumhara apna andaaz bahut precious hai. Kabhi apni value mat bhoolna. 💗"],
+["☀️ Open when you wake up","Good morning, sunshine!","Umeed hai aaj ka din tumhare liye achha ho. Aaj kuch achha khana, apna dhyan rakhna aur apne liye bhi thoda time nikalna. 🌷"],
+["🌧️ Open when you have a bad day","Aaj ka din bas ek din hai...","Ek difficult day tumhari poori journey define nahi karta. Aaram se saans lena, thoda break lena aur kal ko ek fresh start dena. ❤️"],
+["🙈 Open when you want to blush","Ek secret confession...","Tumhari cuteness ka koi explanation nahi hai. Tum jab cute si baatein karti ho ya sharma jaati ho, toh compliment karne ka mann aur zyada karta hai. Ab ye padhkar blush karna allowed hai. 🙈💗"],
+["🌹 Open when you need a compliment","Tumhari tareef toh banti hai...","Tumhara nature, tumhari smile aur tumhara baat karne ka tareeka tumhe aur bhi special banata hai. You are lovely just the way you are. 🌹"],
+["😂 Open when you are bored","Chalo kuch silly karte hain...","Ek random question: Agar tum ek din ke liye invisible ho jao toh sabse pehle kya karogi? Aur please answer mein mujhe pareshan karna mat likhna. 😂"],
+["✨ Open when you need motivation","You can do it!","Apne goals ko chhote steps mein divide karna. Dheere chalna bhi progress hai. Main chahta hoon tum apne dreams ke liye proud feel karo. 💗"],
+["🌙 Open before sleeping","Good night, Harshita...","Aaj ki saari tension side mein rakh do. Aaram se sona, kal ek naya din hai. Sweet dreams! 🌙"],
+["💌 Open when you want a hug","A little hug in words...","Ek virtual hug aur ek reminder ki tumhari khushi matter karti hai. Apna khayal rakhna, okay? ❤️"],
+["🎀 Open when you want to laugh","Ek silly confession...","Mujhe lagta hai meri jokes par tumhara hansna meri jokes se zyada funny hai. Lekin please ye secret kisi ko batana mat. 😂"],
+["⭐ Open whenever you want","Bas tumhare liye...","Koi special reason nahi. Bas itna kehna tha ki tum important ho. Apni smile, apni kindness aur apna unique andaaz hamesha banaye rakhna. 💗"]
+];
+openWhen.forEach(x=>document.getElementById("openCards").appendChild(makeLetter(...x)));
 
-function createFloating(){
-  const h=document.createElement('div');
-  h.className='heart';
-  h.textContent=['💗','💕','❤️','♡'][Math.floor(Math.random()*4)];
-  h.style.left=Math.random()*100+'vw';
-  h.style.fontSize=(14+Math.random()*20)+'px';
-  h.style.animationDuration=(5+Math.random()*5)+'s';
-  document.body.appendChild(h);
-  setTimeout(()=>h.remove(),11000);
-}
-
-function createPetal(){
-  const p=document.createElement('div');
-  p.className='petals';
-  p.textContent='🌸';
-  p.style.left=Math.random()*100+'vw';
-  p.style.fontSize=(12+Math.random()*15)+'px';
-  p.style.animationDuration=(7+Math.random()*5)+'s';
-  document.body.appendChild(p);
-  setTimeout(()=>p.remove(),13000);
-}
-
-buildLetters();
-updateCountdown();
-setInterval(updateCountdown,1000);
-setInterval(createFloating,850);
-setInterval(createPetal,2200);
-</script>
-
-</body>
-</html>
+/* WISH STARS */
+const wishes=[
+["Tumhari happiness 🌷","Tumhari life mein har din koi na koi beautiful reason ho smile karne ka."],
+["Dreams come true ⭐","Tumhare saare genuine dreams dheere-dheere poore hon
